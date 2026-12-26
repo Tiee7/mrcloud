@@ -1,0 +1,8 @@
+﻿episode_id,version,line_count,unicode_chars_excluding_linebreaks,narration_sha256,status
+EPG004,v1.1,16,519,defaa5b5c0f7265841ac10790edd7b0e74ce38c57c4d1eeaa83b6764eefb92ce,voice-ready; no TTS generated
+EPG005,v1.1,12,360,17354254ec9cd6a3b5b0827e1ad85e4577153a8573474c629b7de434595e7fd4,voice-ready; no TTS generated
+EPG006,v1.1,13,478,c26103cbda5cd14b63dcd746a30076170b181b4af18f66ae6150a2fb2c3c0108,voice-ready; no TTS generated
+EPG007,v1.1,12,377,c66f0196f95b1741878b9a5b283444ce5e51b88e9b3358d81e6511db756c38d0,voice-ready; no TTS generated
+EPG008,v1.1,13,516,d35066bfadf4c1d288ddb273fb1be2b6d2269ef97df2cb08de08000cd5aede5c,voice-ready; no TTS generated
+EPG009,v1.0,11,391,9c31cc5b81b312aef50dc2c933825ba0033748567e5e54a85d6ac3aa32ff049a,voice-ready; no TTS generated
+EPG010,v1.0,12,456,f52b784bfbbf11a2d2fbfa3ea340270b3d70bfa571f8b2cbe41a5be93bb172fd,voice-ready; no TTS generated
