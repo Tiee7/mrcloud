@@ -9,7 +9,9 @@
 <title>课程预览 · 云先生的AI课堂</title>
 <link rel="icon" href="../assets/cloud.svg">
 <link rel="stylesheet" href="screen.css">
-<script defer src="library.js"></script>
+<link rel="stylesheet" href="../workbuddy/memo.css">
+<script defer src="../workbuddy/memo.js?v=2" data-course="preview"></script>
+<script defer src="library.js?v=memo1"></script>
 </head>
 <body>
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -34,7 +36,7 @@
    <noscript>请开启JavaScript以播放视频。</noscript>
  </form>
  <div id="library" hidden>
-  <section aria-label="课程播放">
+  <section class="watch" aria-label="课程播放">
    <div class="screen">
     <video id="video" controls playsinline preload="metadata" hidden></video>
     <div id="overlay">
@@ -53,7 +55,21 @@
     <button id="bookmark" aria-pressed="false"><svg><use href="#mark"/></svg><span>收藏</span></button>
    </div>
   </section>
-  <aside>
+  <div class="side">
+   <section class="memo" aria-labelledby="memoHeading">
+    <div class="memoRow">
+     <h2 id="memoHeading"><label for="memoText">第<span id="memoNumber"></span>课备忘录</label></h2>
+     <button id="memoExport" aria-haspopup="dialog">汇总导出 <span id="memoCount">0</span></button>
+    </div>
+    <textarea id="memoText" rows="4" autocomplete="off" aria-describedby="memoHint memoStatus" placeholder="记下这一课的问题或修改建议，每行一条…"></textarea>
+    <div class="memoRow">
+     <button id="memoStamp" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>插入时间 <span id="memoTime">00:00</span></button>
+     <button id="memoClear" disabled>清空本课</button>
+    </div>
+    <p id="memoHint">仅存于当前浏览器，每课最后编辑后保留48小时。</p>
+    <p id="memoStatus" role="status"></p>
+   </section>
+   <aside>
    <div class="head"><h2>课程目录</h2><span id="counts"></span></div>
    <div class="find"><svg><use href="#search"/></svg><input type="search" id="query" aria-label="搜索课号或标题" placeholder="搜索课号或标题"></div>
    <div class="filters">
@@ -62,7 +78,22 @@
     <button id="locate">定位当前</button>
    </div>
    <div id="list"></div>
-  </aside>
+   </aside>
+  </div>
+  <dialog id="memoDialog" aria-labelledby="memoDialogTitle">
+   <div class="memoRow">
+    <h2 id="memoDialogTitle">备忘录汇总</h2>
+    <button id="memoClose" aria-label="关闭汇总" autofocus>关闭</button>
+   </div>
+   <p id="memoSummary"></p>
+   <textarea id="memoOutput" aria-label="按课时排序的备忘录" readonly></textarea>
+   <div class="memoActions">
+    <button id="memoClearAll">清空全部</button>
+    <button id="memoDownload">下载 TXT</button>
+    <button id="memoCopy">复制全文</button>
+   </div>
+   <p id="memoFeedback" role="status"></p>
+  </dialog>
  </div>
 </main>
 </body></html>

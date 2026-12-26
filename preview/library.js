@@ -47,6 +47,7 @@ async function unlock(raw){
   $('gate').hidden=true;
   $('library').hidden=$('lockPage').hidden=false;
   rows=library.episodes;
+  reviewMemos.init(rows);
   for (const [i,name] of Object.entries(library.stages)){
     $('choose').add(new Option(stageLabel(i)+' · '+name,i));
   }
@@ -80,6 +81,7 @@ function drawList(){
     const item=document.createElement('button');
     item.className='item';
     item.dataset.i=i;
+    reviewMemos.mark(item,x.n);
     item.innerHTML='<b>'+ep(x.n)+'</b><span></span><time>'+fmt(x.seconds)+'</time>';
     const text=item.querySelector('span');
     text.textContent=x.title;
@@ -160,6 +162,7 @@ function select(i,playNow){
   release();
   current=i;
   const x=rows[i];
+  reviewMemos.select(x.n);
   state.last=x.n;
   save();
   $('title').textContent=x.title;
@@ -248,7 +251,7 @@ video.onloadedmetadata=()=>{
 video.onerror=()=>{if(video.hasAttribute('src')&&video.error)retry()};
 video.onended=()=>{
   remember();
-  if(state.auto && current<rows.length-1)select(current+1,true);
+  if(state.auto && current<rows.length-1 && !reviewMemos.editing())select(current+1,true);
 };
 video.onpause=()=>{if(video.hasAttribute('src')&&video.paused)remember()};
 video.ontimeupdate=()=>{

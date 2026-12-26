@@ -1,7 +1,10 @@
 'use strict';
 
 const reviewMemos = (() => {
-  const prefix = 'mrcloud-workbuddy:memo:v1:';
+  // Keep the existing WorkBuddy keys for notes created before the shared editor.
+  const isPreview = document.currentScript.dataset.course === 'preview';
+  const courseName = isPreview ? 'AI课堂' : 'WorkBuddy';
+  const prefix = isPreview ? 'mrcloud-preview:memo:v1:' : 'mrcloud-workbuddy:memo:v1:';
   const lifetime = 48 * 60 * 60 * 1000;
   const byId = id => document.getElementById(id);
   const input = byId('memoText');
@@ -154,7 +157,7 @@ const reviewMemos = (() => {
     refresh();
   };
   byId('memoClearAll').onclick = () => {
-    if (!confirm('清空全部 WorkBuddy 备忘录？清空后无法恢复。收藏和播放进度会保留。')) return;
+    if (!confirm('清空全部' + courseName + '备忘录？清空后无法恢复。收藏和播放进度会保留。')) return;
     for (const lesson of lessons) write(lesson.n, null);
     refresh();
     if (unsaved.size) byId('memoFeedback').textContent = '浏览器未能清除全部记录，请检查存储权限。';
@@ -188,7 +191,7 @@ const reviewMemos = (() => {
     const file = new Blob(['\uFEFF', output.value], {type: 'text/plain;charset=utf-8'});
     const link = document.createElement('a');
     link.href = URL.createObjectURL(file);
-    link.download = 'WorkBuddy-审片备忘录.txt';
+    link.download = courseName + '-审片备忘录.txt';
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 60000);
   };
