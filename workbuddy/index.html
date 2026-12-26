@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#111216">
+<title>课程预览 · 云先生的 WorkBuddy 实战课堂</title>
+<link rel="icon" href="../assets/cloud.svg">
+<link rel="stylesheet" href="../preview/screen.css">
+<script defer src="library.js"></script>
+<style>
+.study{margin:22px 0;padding:18px 0;border-top:1px solid #37373c;line-height:1.7}
+.study p{white-space:pre-line;margin:9px 0}.study summary{cursor:pointer;color:var(--accent)}
+.study details{margin:14px 0}.study button{color:inherit;border:1px solid #55493e;border-radius:7px;padding:7px 10px;font-size:14px}
+.study button:hover{color:var(--accent)}#cuts,.actions{display:flex;flex-wrap:wrap;gap:6px}
+#prompt{background:#232329;padding:14px;border-left:3px solid var(--accent);user-select:text}
+#goal,#note{color:var(--dim);font-size:14px}
+@media(max-width:520px){.brand{font-size:14px}.top{gap:4px}#lockPage{font-size:13px;white-space:nowrap}#cuts button{padding:7px}}
+</style></head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arr" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v3"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.2q0-2.6 2.4-1.3l12.5 7.6q2.1 1.5 0 3L8.4 21.1Q6 22.4 6 19.8z"/></symbol>
+<symbol id="mark" viewBox="0 0 24 24"><path d="M6 3h12q1 0 1 1v17l-7-4-7 4V4q0-1 1-1Z"/></symbol>
+</svg>
+<header><div class="wrap top">
+ <div class="brand"><img src="../assets/cloud.svg" alt="" width="37" height="32">云先生的 WorkBuddy 实战课堂</div>
+ <span class="context">课程预览</span>
+ <button id="lockPage" hidden><svg><use href="#lock"/></svg>锁定</button>
+</div></header>
+<main class="wrap">
+ <form id="gate">
+   <div class="gateArt"><svg><use href="#lock"/></svg></div>
+   <h1>课程预览</h1><p>打开专用链接，或在这里输入预览码。</p>
+   <input id="code" type="password" autocomplete="off" placeholder="预览码或完整链接" aria-label="预览码或完整链接" required>
+   <button type="submit">打开课程</button>
+   <div id="feedback" role="status"></div>
+   <noscript>请开启JavaScript以播放视频。</noscript>
+ </form>
+ <div id="library" hidden>
+  <section aria-label="课程播放">
+   <div class="screen">
+    <video id="video" controls playsinline preload="metadata" hidden></video>
+    <div id="overlay">
+     <span id="coverNo"></span>
+     <button id="start" aria-label="播放本课"><svg><use href="#play"/></svg></button>
+     <div id="message" role="status"></div>
+     <progress id="loading" max="100" hidden></progress>
+    </div>
+   </div>
+   <div class="meta"><span id="currentStage"></span><span id="duration"></span></div>
+   <h1 id="title" aria-live="polite"></h1>
+   <div class="controls">
+    <button id="before"><svg><use href="#arr"/></svg>上一课</button>
+    <button id="after">下一课<svg><use href="#arr"/></svg></button>
+    <label><input type="checkbox" id="auto">连续播放</label>
+    <button id="bookmark" aria-pressed="false"><svg><use href="#mark"/></svg><span>收藏</span></button>
+   </div>
+   <div class="study">
+    <div id="cuts"></div>
+    <p id="goal"></p><p id="prompt"></p>
+    <div class="actions"><button id="copy">复制指令</button><button id="download">下载练习与讲稿</button></div>
+    <details id="answerBox"><summary>核对练习结果</summary><p id="answer"></p></details>
+    <details id="voiceBox"><summary>口播全文</summary><p id="voice"></p></details>
+    <p id="note">三店数据均为虚构，练习请用副本。画面结合腾讯官方文档截图、操作示意与本地工具演示。</p>
+   </div>
+  </section>
+  <aside>
+   <div class="head"><h2>课程目录</h2><span id="counts"></span></div>
+   <div class="find"><svg><use href="#search"/></svg><input type="search" id="query" aria-label="搜索课号或标题" placeholder="搜索课号或标题"></div>
+   <div class="filters">
+    <select id="choose" aria-label="按阶段筛选"><option value="">全部阶段</option></select>
+    <button id="stars" aria-pressed="false">已收藏</button>
+    <button id="locate">定位当前</button>
+   </div>
+   <div id="list"></div>
+  </aside>
+ </div>
+</main>
+</body></html>
