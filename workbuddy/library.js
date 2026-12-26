@@ -47,6 +47,7 @@ async function unlock(raw){
   $('gate').hidden=true;
   $('library').hidden=$('lockPage').hidden=false;
   rows=library.episodes;
+  reviewMemos.init(rows);
   for (const [i,name] of Object.entries(library.stages)){
     $('choose').add(new Option(stageLabel(i)+' · '+name,i));
   }
@@ -83,6 +84,7 @@ function drawList(){
     item.innerHTML='<b>'+ep(x.n)+'</b><span></span><time>'+fmt(x.seconds)+'</time>';
     const text=item.querySelector('span');
     text.textContent=x.title;
+    reviewMemos.mark(item,x.n);
     if (marked){
       const star=document.createElement('em');
       star.textContent='★';
@@ -170,6 +172,7 @@ function select(i,playNow){
   $('message').textContent=pos?'从 '+fmt(pos)+' 继续观看':'';
   $('before').disabled=i===0;
   $('after').disabled=i===rows.length-1;
+  reviewMemos.select(x.n);
   showPractice(x);
   refreshMark();drawList();center();
   if(playNow)play();
@@ -246,7 +249,8 @@ video.onloadedmetadata=()=>{
 video.onerror=()=>{if(video.hasAttribute('src')&&video.error)retry()};
 video.onended=()=>{
   remember();
-  if(state.auto && current<rows.length-1)select(current+1,true);
+  // Keep the current lesson in place while the reviewer is typing.
+  if(state.auto && current<rows.length-1 && !reviewMemos.editing())select(current+1,true);
 };
 video.onpause=()=>{if(video.hasAttribute('src')&&video.paused)remember()};
 video.ontimeupdate=()=>{
