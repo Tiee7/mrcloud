@@ -10,6 +10,8 @@
 - [目录与课标细项清单](curriculum-detail-checklist.csv)：78 个目录项及 79 项 2022 课标检查项（70 项内容要求、6 项学业要求、2 项区域选学约束、1 项课时要求），逐项标明核验边界。
 - [知识点 ID→章节→计划视频](episode-map.csv)：59 个源 ID、当前章节映射和计划视频；映射状态不代表知识点已覆盖。
 - [第二章37项脚本与成片覆盖](chapter-two-point-coverage.csv)：地球与地球仪、地球运动和太空探索的逐点脚本行及实际画面时间。
+- [第三章点位映射与分集顺序](chapter-three-plan.md)：保留上游知识点原文，以源 ID、课标项和分集顺序建立点位映射。
+- [第三章点位覆盖表](chapter-three-point-coverage.csv)：第三章课标要求和地形图补点的分集安排；旁白与成片尚未制作。
 - [配音稿版本与校验清单](episode-draft-manifest.csv)：EPG004–EPG008 v1.2及EPG009–EPG010 v1.1的旁白字数与SHA-256。
 - [分集目录映射](episode-chapter-map.csv)：第一章成片与第二章已制作分集的目录/状态映射。
 - [EPG001 v1.2 成片、字幕与验收](episodes/EPG001/brief.md)：已完成渲染和技术验收；人工逐句听审待完成。
