@@ -1304,5 +1304,5 @@
 
 - 湘教版四册目录：[`xiangjiao-scope.md`](xiangjiao-scope.md)，2022 年课程标准修订版。
 - 课程标准条目：[`curriculum-detail-checklist.csv`](curriculum-detail-checklist.csv)，逐项核对编号 STD-001 至 STD-079。
-- 逐条考试来源：[`exam-sources.md`](exam-sources.md)。其中有湖南真实考试和标注湘教版的阶段卷；没有 10 套均已下载、完整核读并逐题映射的湘教版会考卷。
+- 逐条考试来源：[`exam-sources.md`](exam-sources.md)。已登记 5 套湖南真实考试和 5 套模拟/复习卷；真实考试未标教材版本，模拟卷仅 2 套明确标注湘教版，完整十卷逐题映射尚未完成。
 - 教材正文页码栏未核：当前目录快照不含正文页。正式补页码需对照可读的四册同版教材。
