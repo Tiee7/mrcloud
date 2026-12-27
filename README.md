@@ -1,21 +1,25 @@
-# 云先生的AI课堂 · 课程试看
+# 云先生课堂 · 全科课程资源库
 
-学员可以逐期比较两个版本，选择喜欢的讲法，最后把三期偏好合成一句话，复制后自行发送。页面不收集姓名或偏好，不会自动提交反馈。
+[课程首页](https://tiee7.github.io/mrcloud/)
 
-## 发布到GitHub Pages
+本仓库采用每科独立的固定英文一级目录，具体约定见 [COURSE-STRUCTURE.md](COURSE-STRUCTURE.md)。
 
-Pages设置中选择 **Deploy from a branch**，分支选 **main**，目录选 **/(root)**。发布后访问 <https://tiee7.github.io/mrcloud/>。网站只用相对路径，样式、脚本、海报和六个MP4随仓库提供，无需安装依赖或配置后端。
+| 科目 | 入口 | 状态 |
+|---|---|---|
+| 语文 | [chinese/](chinese/) | 筹备中 |
+| 数学 | [mathematics/](mathematics/) | 筹备中 |
+| 英语 | [english/](english/) | 筹备中 |
+| 地理 | [geography/](geography/) | 制作与核验中 |
+| 历史 | [history/](history/) | 筹备中 |
+| 生物 | [biology/](biology/) | 筹备中 |
+| 物理 | [physics/](physics/) | 筹备中 |
+| 化学 | [chemistry/](chemistry/) | 筹备中 |
+| 道德与法治 | [civics/](civics/) | 筹备中 |
+| AI 通识与应用 | [ai/](ai/) | 已有课程入口 |
 
-## 本地预览
+## 旧课程兼容
 
-在项目根目录执行 `python3 -m http.server 3000`，打开 <http://localhost:3000/>。手机浏览器无法使用剪贴板时，可长按选取反馈句子复制。
-
-## 视频与选择
-
-| 期数 | 主题 | A版 | B版 |
-|---|---|---|---|
-| 58 | 洗衣机选购 | [02:18](videos/ep58-a.mp4) | [02:08](videos/ep58-b.mp4) |
-| 60 | 装修报价 | [02:40](videos/ep60-a.mp4) | [02:08](videos/ep60-b.mp4) |
-| 66 | 视频来电与转账 | [02:28](videos/ep66-a.mp4) | [02:14](videos/ep66-b.mp4) |
-
-每次只播放一个视频。只有点击播放才请求对应的MP4。单次页面访问内保留播放位置。选择保存在浏览器的localStorage里，刷新后仍可修改。禁用本地存储时，仅在当前页面保留。以后更换视频批次时请同步修改app.js中的storageKey，避免沿用旧选择。
+- [AI 试看](ai/trial.html)、[WorkBuddy](workbuddy/)、[旧版预览](preview/) 保留现有媒体路径。
+- GitHub Pages 继续用 main / (root)，无需增加 Actions 或后端。
+- 本地预览：在项目根目录执行 `python3 -m http.server 3000`。
+- 旧试看页面 A/B 选择只保存在浏览器本机，不收集姓名、不自动提交。详情见 [ai/README.md](ai/README.md)。
