@@ -10,9 +10,12 @@
 - [目录与课标细项清单](curriculum-detail-checklist.csv)：78 个目录项及 79 项 2022 课标检查项（70 项内容要求、6 项学业要求、2 项区域选学约束、1 项课时要求），逐项标明核验边界。
 - [知识点 ID→章节→计划视频](episode-map.csv)：59 个源 ID、当前章节映射和计划视频；映射状态不代表知识点已覆盖。
 - [第二章37项脚本与成片覆盖](chapter-two-point-coverage.csv)：地球与地球仪、地球运动和太空探索的逐点脚本行及实际画面时间。
-- [第三章点位映射与分集顺序](chapter-three-plan.md)：保留上游知识点原文，以源 ID、课标项和分集顺序建立点位映射。
-- [第三章点位覆盖表](chapter-three-point-coverage.csv)：第三章课标要求和地形图补点的分集安排；旁白与成片尚未制作。
-- [配音稿版本与校验清单](episode-draft-manifest.csv)：EPG004–EPG008 v1.2及EPG009–EPG010 v1.1的旁白字数与SHA-256。
+- [第三章点位映射与分集顺序](chapter-three-plan.md)：以源 ID、课标项和分集顺序建立点位映射；不复制上游知识点原文。
+- [第三章点位覆盖表](chapter-three-point-coverage.csv)：44 项知识点到 EPG011–EPG015 v1.0 旁白行的对应；真实视频时间等配音后回填。
+- [第三章事实与易错点核对](chapter-three-fact-review-v1.0.md)：五集事实检查、常见混淆和来源边界。
+- [Remotion 静态场景测试报告](remotion/chapter-three/scene-test-report.md)：五集 1920×1080 无声样张与工程测试结果。
+- [EPG011–EPG015 配音稿与分镜](episodes/EPG011/brief.md)、[EPG012](episodes/EPG012/brief.md)、[EPG013](episodes/EPG013/brief.md)、[EPG014](episodes/EPG014/brief.md)、[EPG015](episodes/EPG015/brief.md)：v1.0 送 Primary 云先生音色的旁白稿、分镜与范围说明。
+- [配音稿版本与校验清单](episode-draft-manifest.csv)：EPG004–EPG010既有稿及 EPG011–EPG015 v1.0 旁白字数与 SHA-256。
 - [分集目录映射](episode-chapter-map.csv)：第一章成片与第二章已制作分集的目录/状态映射。
 - [EPG001 v1.2 成片、字幕与验收](episodes/EPG001/brief.md)：已完成渲染和技术验收；人工逐句听审待完成。
 - [EPG002 v1.2 成片、字幕与验收](episodes/EPG002/brief.md) 与 [EPG003 v1.2 成片、字幕与验收](episodes/EPG003/brief.md)：原速旁白已对齐；技术解码完成，人工逐句听审待完成。
@@ -24,7 +27,7 @@
 
 上游 59 条是人教版口径。现有湘教版映射只有 51 条，另有 8 条没有直接映射；未映射不代表教材不覆盖，必须继续按湘教版目录和正文核对。
 
-EPG001–EPG003 v1.2 成片和第二章 EPG004/EPG005/EPG009/EPG006/EPG007/EPG010/EPG008 成片均已复用既有音频完成渲染、字幕对齐和逐点画面时间回填；人工逐句听审与教材正文逐页核验仍待完成。EPG004–EPG008为v1.2、EPG009–EPG010为v1.1配音稿。第二章37项记录脚本点位及成片时间，不证明教材正文或考试题面全部覆盖。EPG003 没有讲等高线、分层设色或基本地形判读，不计入 `cng_j005`。
+EPG001–EPG003 v1.2 成片和第二章 EPG004/EPG005/EPG009/EPG006/EPG007/EPG010/EPG008 成片均已复用既有音频完成渲染、字幕对齐和逐点画面时间回填；人工逐句听审与教材正文逐页核验仍待完成。EPG004–EPG008为v1.2、EPG009–EPG010为v1.1配音稿。第二章37项记录脚本点位及成片时间，不证明教材正文或考试题面全部覆盖。EPG003 没有讲等高线、分层设色或基本地形判读，不计入 `cng_j005`。EPG011–EPG015 v1.0 脚本覆盖点已映射，仍待用户配音、逐页教材核验和完整题面逐题检查；未把静态样张当作成片。
 
 湖南地区真实考试页面通常不标教材版本。可见的湘教版资源多为月考、期中或期末卷；这批来源可帮助查漏，不能包装成 10 套都已核实的湘教版完整会考模拟卷。逐题覆盖矩阵尚未完成。
 

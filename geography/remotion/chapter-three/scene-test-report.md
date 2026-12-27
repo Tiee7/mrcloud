@@ -1,0 +1,25 @@
+# EPG011–EPG015 Remotion 静态场景测试
+
+- 工程：本仓库 `geography/remotion/chapter-three/`，Remotion 4.0.550。
+- 环境：Cloud 工作区；通过已有 `/usr/bin/chromium` 渲染，没有下载或安装额外浏览器。
+- 覆盖：五个 composition 均成功打包并渲染 frame 0；PNG 为 1920×1080、RGB。
+- 结果：五张静态分镜样张已目视检查。标题、主要示意和标签在画布内；EPG011 地图标签经位置调整后未再与相邻标签重叠。
+- 局限：这些是无音频静态样张，不是连续动画、配音版或最终成片。字幕、真实旁白时间、成片全文件解码和关键帧验收等用户交付 Primary 配音后完成。
+
+## 样张
+
+| 分集 | 预览 |
+|---|---|
+| EPG011 | [打开样张](previews/EPG011.png) |
+| EPG012 | [打开样张](previews/EPG012.png) |
+| EPG013 | [打开样张](previews/EPG013.png) |
+| EPG014 | [打开样张](previews/EPG014.png) |
+| EPG015 | [打开样张](previews/EPG015.png) |
+
+## 可复现命令
+
+```sh
+remotion still index.jsx EPG011Scene EPG011.png --frame=0 --browser-executable=/usr/bin/chromium
+```
+
+其余 composition ID 为 `EPG012Scene` 至 `EPG015Scene`。渲染依赖使用当前 Cloud 环境已有 Remotion 安装；本仓库只保存工程源代码和预览 PNG，不含 `node_modules`、WAV 或 MP4。
