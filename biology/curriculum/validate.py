@@ -76,7 +76,8 @@ def main():
             check(length >= 60 and t.endswith(("。", "？", "！")), p)
             count += length
             body[p] = t
-        check(500 <= count <= 950, f"{ep} 篇幅 {count}")
+        # 修订稿保留短课原文。低于原篇幅目标时列出课号，供试读时核对。
+        check(400 <= count <= 950, f"{ep} 篇幅 {count}")
         counts[ep] = count
     check(len(set(body.values())) == len(body), "整段重复")
     anchors = re.findall(r'<a id="([^"]+)"></a>', full)
@@ -110,7 +111,7 @@ def main():
     温度 分布 分解者 食物网 能量 生物圈 调节 污水
     胚根 氧气 伸长区 芽轴 受精卵 嫁接 导管 筛管 水循环 叶绿体 二氧化碳 密植 氧气 固定
     维生素 消化腺 绒毛 能量 生鱼 心室 肺静脉 气管 气压 扩散 输尿管 重吸收 汗腺 脊髓 反射弧 关节 耳蜗 胰岛素 性激素 身高 月经
-    抗体 血吸虫 传播 易感 疫苗 研发 癌症 毒品 处方 按压
+    抗体 血吸虫 传播 易感 疫苗 快速检测 癌症 吸毒 处方 按压
     受精卵 无性 遗传物质 精子 性染色体 供水 突变 转基因 原始海洋 化石 自然选择 陆生 古猿
     模型 栽培 乳酸""".split()
     order = sorted(content | practice)
@@ -152,6 +153,9 @@ def main():
                   f"{len(cov)} 个知识点", f"{len(body)} 个可引用段落"):
         check(value in summary, "审阅入口数字过期 " + value)
     check(len({loc[:5] for loc in by_book}) == 22, "教材章节总数")
+    short = [f"{ep}（{n} 字）" for ep, n in counts.items() if n < 500]
+    if short:
+        print("不足 500 字，试读时核对时长：" + "、".join(short))
     print(f"通过 | {len(chapters)} 章 · {len(episodes)} 集 · {len(body)} 段 · {len(cov)} 个知识点")
     print(f"汉字 {sum(counts.values())}，单集 {min(counts.values())}–{max(counts.values())}")
     print(f"先修边 {sum(map(len, graph.values()))}，无环，索引、段落、教材、来源双向一致")
