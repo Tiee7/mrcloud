@@ -1,8 +1,8 @@
 ﻿episode_id,version,line_count,unicode_chars_excluding_linebreaks,narration_sha256,status
-EPG004,v1.2,14,463,75aa2b2e3ebd1d90ee06003dd20e6de297ed993efd58718e0646304423b40d16,script-coverage plan; no TTS or audio; no video demonstration timecodes
-EPG005,v1.2,12,374,e1aa8e73ffbc3654692602012664ee96511c04da128607961ac28e21dd2c3a0e,script-coverage plan; no TTS or audio; no video demonstration timecodes
-EPG009,v1.1,11,440,657add1f95ad9073deb82e97f6d427dc94ad9cd1ea1e7435ff10625916ce3780,script-coverage plan; no TTS or audio; no video demonstration timecodes
-EPG006,v1.2,14,552,5f040996d510ef31cc2e2789f3e3f8812fc830762e44ab8b14e01278959e14c7,script-coverage plan; no TTS or audio; no video demonstration timecodes
-EPG007,v1.2,12,386,cf21aca31edf64f40db8cc274509331bec2d2bf63232db67556b46c0690bc75b,script-coverage plan; no TTS or audio; no video demonstration timecodes
-EPG010,v1.1,14,607,e439aa280b14874667cc83d2559914235507f0b4767ff6633b55db4ed1d3e6f8,script-coverage plan; no TTS or audio; no video demonstration timecodes
-EPG008,v1.2,16,573,4ad707c0c42044f4bbd316cea66217bfbfeb0baffdb10ecd6284fc36fc4cb9ca,script-coverage plan; no TTS or audio; no video demonstration timecodes
+EPG004,v1.2,14,463,75aa2b2e3ebd1d90ee06003dd20e6de297ed993efd58718e0646304423b40d16,existing WAV reused; continuous audio aligned; rendered MP4 and SRT; human listen/textbook/exam review pending
+EPG005,v1.2,12,374,e1aa8e73ffbc3654692602012664ee96511c04da128607961ac28e21dd2c3a0e,existing WAV reused; continuous audio aligned; rendered MP4 and SRT; human listen/textbook/exam review pending
+EPG009,v1.1,11,440,657add1f95ad9073deb82e97f6d427dc94ad9cd1ea1e7435ff10625916ce3780,existing WAV reused; continuous audio aligned; rendered MP4 and SRT; human listen/textbook/exam review pending
+EPG006,v1.2,14,552,5f040996d510ef31cc2e2789f3e3f8812fc830762e44ab8b14e01278959e14c7,existing WAV reused; continuous audio aligned; corrected visual rerender complete; MP4 and SRT verified; human listen/textbook/exam review pending
+EPG007,v1.2,12,386,cf21aca31edf64f40db8cc274509331bec2d2bf63232db67556b46c0690bc75b,existing WAV reused; continuous audio aligned; SRT ready; video render pending; human listen/textbook/exam review pending
+EPG010,v1.1,14,607,e439aa280b14874667cc83d2559914235507f0b4767ff6633b55db4ed1d3e6f8,existing WAV reused; continuous audio aligned; SRT ready; video render pending; human listen/textbook/exam review pending
+EPG008,v1.2,16,573,4ad707c0c42044f4bbd316cea66217bfbfeb0baffdb10ecd6284fc36fc4cb9ca,existing WAV reused; continuous audio aligned; SRT ready; video render pending; human listen/textbook/exam review pending
