@@ -4,12 +4,12 @@
     "title": "远古人类与原始农业",
     "era": "史前",
     "lead": "从一颗牙齿、一块石片讲起，走进河姆渡与半坡村落。",
-    "duration": 372,
-    "durationLabel": "06:12",
+    "duration": 371,
+    "durationLabel": "06:11",
     "quiz": 309,
     "quizLabel": "05:09",
-    "answer": 342,
-    "answerLabel": "05:42",
+    "answer": 341,
+    "answerLabel": "05:41",
     "poster": "assets/01.jpg",
     "video": "episodes/01/final.mp4",
     "chapters": [
@@ -61,7 +61,7 @@
       {
         "title": "解析 · 答案选 D",
         "source": "七上第1至2课",
-        "time": 342
+        "time": 341
       }
     ]
   },
