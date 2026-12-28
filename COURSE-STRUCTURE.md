@@ -8,9 +8,9 @@
 subject/
 ├── index.html          # 公开科目首页
 ├── README.md           # 学科范围与进度
-├── ALL-NARRATION.md    # 完整口播稿（待实际内容汇总）
+├── ALL-NARRATION.md    # 完整口播稿与出处
 ├── curriculum/        # 教材章节、独立知识点 ID、覆盖矩阵
-├── episodes/          # 每集独立目录：brief.md、narration.txt、字幕、最终MP4
+├── episodes/          # 每集独立目录：brief.md、script.md、narration.txt、字幕、最终MP4
 ├── practice/          # 原创练习及测验
 └── interactive/       # 可运行的交互式课件
 ````
