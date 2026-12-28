@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 22 课 · 看图提示词</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1e2f3a;background:#faf9f5;font:17px/1.8 system-ui,"Noto Sans CJK SC",sans-serif}
+main{width:min(91%,800px);margin:32px auto}header{padding-bottom:24px;border-bottom:2px solid #203944}header b{font-size:16px;color:#49616e}header b:before{content:"";display:inline-block;width:72px;height:5px;margin:0 16px 5px 0;background:linear-gradient(90deg,#ee754b,#fac666,#82d885,#5ed9ff,#a295ff)}
+h1{font-size:clamp(24px,5vw,35px);line-height:1.35;margin:16px 0}h2{font-size:21px;line-height:1.5;margin:0 0 12px}em{font-style:normal;color:#af4616;margin-right:14px;font-family:monospace}
+section{padding:22px 0;border-bottom:1px solid #b9c8cb}article+article{margin-top:16px}p{margin:0}article p{background:#edf1ef;padding:13px 17px;border-left:3px solid #598879;user-select:text}
+div{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:7px;color:#405863;font-size:15px}
+button{flex:none;font:inherit;font-size:14px;padding:5px 13px;border-radius:6px;background:#233d50;color:white;border:none;cursor:pointer}button:focus-visible{outline:3px solid #e58748}button:hover{background:#335b67}footer,header p{font-size:15px;color:#475961}footer{padding-top:18px}
+@media print{@page{size:A4;margin:15mm}body{font-size:11pt;background:white}main{width:100%;margin:0}button{display:none}section{break-inside:avoid;padding:12px 0}article p{padding:5px 12px}h1{font-size:20pt}h2{font-size:14pt}article+article{margin-top:8px}}
+</style><main><header><b>云先生的AI课堂 · 第 22 课</b><h1>让 AI 看图的三组常用提示词</h1><p>发图前，遮住姓名、门牌号、账号等无关的个人信息。长截图可以分段发，保留表头和行号，尽量别截断一行。</p></header><section><h2><em>01</em>读通知｜先抄原文，再问我家</h2><article><div>第一轮<button type="button" aria-live="polite">复制提示词</button></div><p>请原样抄出通知里的停水时间、涉及楼栋和全部备注，保留“至”“与”“除外”等原字。看不清的地方标成“待核对”，不要猜。先不要下结论。</p></article><article><div>对照图片核实原文后，再发第二轮<button type="button" aria-live="polite">复制提示词</button></div><p>我家在【4】栋，属于【住宅】。请根据核对过的原文，告诉我是否在停水范围内、是否需要提前存水，并引用判断依据。如果信息不足，请说清楚还缺什么。</p></article></section><section><h2><em>02</em>整理账单｜分清小计和合计</h2><article><div>发图时一起发送<button type="button" aria-live="polite">复制提示词</button></div><p>请按项目、计费周期和金额整理成表格，帮我核对合计；图片里模糊看不清的数字，直接标成待核对，不要替我猜。</p></article><article><div>遇到缺项时补一句<button type="button" aria-live="polite">复制提示词</button></div><p>请保留原图行号，只把能确认的金额相加，注明小计包含几项。列出待核对的行号，缺项确认前不要给出整单合计。</p></article></section><section><h2><em>03</em>复查表格｜对照行号，找出错位</h2><article><div>替换行号后发送<button type="button" aria-live="polite">复制提示词</button></div><p>请把原表的行号和表头一起带上，逐行抄出第【04】行和第【05】行的项目、计费周期及金额，再与刚才的表格逐项对照。发现不一致时，把原图内容和整理结果并排给我看。被水印或反光挡住的地方标为“待核对”，告诉我应该补拍哪个区域。</p></article></section><footer>使用时，把【】中的示例换成自己的信息。涉及缴费或停水安排时，请以原始账单或物业最新通知为准。</footer></main><script>
+for(const b of document.querySelectorAll("button")) b.onclick=async()=>{
+ const p=b.closest("article").querySelector("p")
+ const ok=()=>b.textContent="已复制"
+ try{await navigator.clipboard.writeText(p.textContent);ok()}
+ catch{const r=document.createRange(),s=getSelection();r.selectNodeContents(p);s.removeAllRanges();s.addRange(r);b.textContent="已选中，请手动复制";try{if(document.execCommand("copy")){ok();s.removeAllRanges()}}catch{}}
+ setTimeout(()=>b.textContent="复制提示词",2700)
+}
+</script></html>

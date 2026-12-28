@@ -1,0 +1,1005 @@
+{
+  "source_commit": "9ef39bc7e98a21e2cacdd6bcac1cb6d288d1364d",
+  "selection": "Latest original cut, no added BGM; standard Yun version for EP004. Review status preserved.",
+  "videos": [
+    {
+      "episode": "EP001",
+      "source": "media/episodes/EP001/exports/EP001-Desk-cut04.mp4",
+      "git_blob": "e44474ae74f43617ccd6500457192d78f009a7ad",
+      "bytes": 13661293,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP001.mp4",
+      "sha256": "e324e5b4773fe8645f71a2c551c2f86f9674925c953f3fa051a3f3cd30025a58"
+    },
+    {
+      "episode": "EP002",
+      "source": "media/episodes/EP002/exports/EP002-Desk-cut02.mp4",
+      "git_blob": "aac129732a4a9299c9e12c72bdf273589cd8cd3e",
+      "bytes": 6472819,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP002.mp4",
+      "sha256": "0755132f2545199d64a97f846690e16379f77b126c59c9eaec66765fd9e9c66f"
+    },
+    {
+      "episode": "EP003",
+      "source": "media/episodes/EP003/exports/EP003-Desk-cut02.mp4",
+      "git_blob": "f3fc873c68c45e9f722a97456f8944632040aa37",
+      "bytes": 7688054,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP003.mp4",
+      "sha256": "a44015c9a85d9bcffc82378dee6763f3c828b14cd25fd082a85500c6565fbe74"
+    },
+    {
+      "episode": "EP004",
+      "source": "media/episodes/EP004/exports/EP004-Desk-Yun-cut01.mp4",
+      "git_blob": "61214d6dc98328f773a55dfda9dac2b471d4d41c",
+      "bytes": 7117313,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP004.mp4",
+      "sha256": "7540730f684f68ecf87d261c1cac1d520bb83a2dead8bc5bfdfd8cdf1e666495"
+    },
+    {
+      "episode": "EP005",
+      "source": "media/episodes/EP005/exports/EP005-Desk-cut01.mp4",
+      "git_blob": "cb8aea82454c035e2265b9bb42bdc6f1c67f76db",
+      "bytes": 14244629,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP005.mp4",
+      "sha256": "8ead0ebec0a0c13c8c7a2b2f715361b33ae05ecbd616d6ab60cd7037e385b55d"
+    },
+    {
+      "episode": "EP006",
+      "source": "media/episodes/EP006/exports/EP006-Desk-cut02.mp4",
+      "git_blob": "7b4051da627dc2b267490233be9f35b262c68480",
+      "bytes": 6719835,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP006.mp4",
+      "sha256": "3604adae7c71a6a70ee5c404001a11be4bb6a64d467fa1317da6f4901558508b"
+    },
+    {
+      "episode": "EP007",
+      "source": "media/episodes/EP007/exports/EP007-Desk-cut01.mp4",
+      "git_blob": "ec8dc1af6086e3ea56b76df06f91c7569a3ee3e5",
+      "bytes": 5625487,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP007.mp4",
+      "sha256": "fdb5777fa087d2303e88d8f683a7c2e55507eca2ef0106b047cf184d0ef1dc59"
+    },
+    {
+      "episode": "EP008",
+      "source": "media/episodes/EP008/exports/EP008-Desk-cut01.mp4",
+      "git_blob": "c176b95c6778c2511a8c0746c6c15abc8a559876",
+      "bytes": 8075561,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP008.mp4",
+      "sha256": "27391c15cf36fa264279f49616b39fb211c44310068d591083748c67b999c020"
+    },
+    {
+      "episode": "EP009",
+      "source": "media/episodes/EP009/exports/EP009-Desk-cut02.mp4",
+      "git_blob": "348a58855273873b4dad825198c662a16e7953dd",
+      "bytes": 5008329,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP009.mp4",
+      "sha256": "11f12c8018c1729080c0183f706c8ae14615fbb02a0be339e1d5984e8eb235a9"
+    },
+    {
+      "episode": "EP010",
+      "source": "media/episodes/EP010/exports/EP010-Desk-cut01.mp4",
+      "git_blob": "c77e076eef3e544008c08df875f75aea292d6f2d",
+      "bytes": 7152983,
+      "status": "口播初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP010.mp4",
+      "sha256": "40c948c72af0814d9c2cdcc28350c49041e1444bee54d9f5bec017652cff803b"
+    },
+    {
+      "episode": "EP011",
+      "source": "media/episodes/EP011/exports/EP011-Desk-cut01.mp4",
+      "git_blob": "290dade401cdb38e25040d504ec4485166d06fd8",
+      "bytes": 7588033,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP011.mp4",
+      "sha256": "f3ad14469cb91b9f539a602f22c7623828083dab42ba805d33eff7a52aa7796f"
+    },
+    {
+      "episode": "EP012",
+      "source": "media/episodes/EP012/exports/EP012-Desk-cut01.mp4",
+      "git_blob": "1b3a95d8cb0819513a33e4617d70bbf9a8372d72",
+      "bytes": 7014296,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP012.mp4",
+      "sha256": "c38b6aa190f7bf63354cd5fc1347ba8b6c11fceef067dede7137e7d331a9a724"
+    },
+    {
+      "episode": "EP013",
+      "source": "media/episodes/EP013/exports/EP013-Desk-cut01.mp4",
+      "git_blob": "54c92dc4369a566786365ad959f7f76613ce5616",
+      "bytes": 8737772,
+      "status": "口播初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP013.mp4",
+      "sha256": "7911a74fec110d73c0c3b9729a54524cc0ab25debf8781e44586850cf5b90888"
+    },
+    {
+      "episode": "EP014",
+      "source": "media/episodes/EP014/exports/EP014-Desk-cut01.mp4",
+      "git_blob": "e188936de0d9f70ec0d7d048ca861f2ca63a989a",
+      "bytes": 8923191,
+      "status": "口播初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP014.mp4",
+      "sha256": "b394041669691ea964f2095ffa0b9efce2c9be9572660dc12d95f76153164fe6"
+    },
+    {
+      "episode": "EP015",
+      "source": "media/episodes/EP015/exports/EP015-Desk-cut01.mp4",
+      "git_blob": "b2dc57c98f008a8ad234451ff38d73480695d465",
+      "bytes": 22385472,
+      "status": "口播初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP015.mp4",
+      "sha256": "aaafbd7ba27e461a4acda6362f5b9d22886ae301ee9ee4f668a102de4ea6b5ed"
+    },
+    {
+      "episode": "EP016",
+      "source": "media/episodes/EP016/exports/EP016-Desk-cut02.mp4",
+      "git_blob": "1110ce910efd236c64238a70df507c7d073a19c6",
+      "bytes": 26538688,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP016.mp4",
+      "sha256": "431040273c01b8353ee64925fa5bab5871128a0763cfef9d9a70af1b2ecb905c"
+    },
+    {
+      "episode": "EP017",
+      "source": "media/episodes/EP017/exports/EP017-Desk-cut01.mp4",
+      "git_blob": "719e6f18fee52308965c67b88c57f2c7f6876bde",
+      "bytes": 16524047,
+      "status": "口播初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP017.mp4",
+      "sha256": "7f226d7df32fcd23d94698879b7a6ddd1f7777164a426128b3074a505b578b7e"
+    },
+    {
+      "episode": "EP018",
+      "source": "media/episodes/EP018/exports/EP018-Desk-cut01.mp4",
+      "git_blob": "b95204ac519bf8cf323d41eb9604614339c9d3ae",
+      "bytes": 15252561,
+      "status": "口播初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP018.mp4",
+      "sha256": "4831a388c84ebafb90ef6d07fc9cf4723373219a13995651c20e007723a2ca63"
+    },
+    {
+      "episode": "EP019",
+      "source": "media/episodes/EP019/exports/EP019-Desk-cut04.mp4",
+      "git_blob": "fb20cc85d45c3feb9dbea14b761c7a0066121483",
+      "bytes": 5156845,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP019.mp4",
+      "sha256": "a5f595b95d0114ee3956c849b56ee10a945739d4a211abed5d6029ed616b7510"
+    },
+    {
+      "episode": "EP020",
+      "source": "media/episodes/EP020/exports/EP020-Desk-cut03.mp4",
+      "git_blob": "ae67d94148e9a0adf41f08314e98c5bd626d0632",
+      "bytes": 31411310,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP020.mp4",
+      "sha256": "6bf54141860908a3e6aedb4e3898d35d0cafb0b00d87dbc26067f3db94cb6a23"
+    },
+    {
+      "episode": "EP021",
+      "source": "media/episodes/EP021/exports/EP021-Desk-cut01.mp4",
+      "git_blob": "49a2d4a6f9f6e2e547e5c3790af4e35a8a871c70",
+      "bytes": 15654260,
+      "status": "口播初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP021.mp4",
+      "sha256": "e3917856bd75d9dd0f1a2e30f68610b3cdbb9464231ab43faa4fea6b00356845"
+    },
+    {
+      "episode": "EP022",
+      "source": "media/episodes/EP022/exports/EP022-Desk-cut06.mp4",
+      "git_blob": "9b67781d53fc96c891fa2341734c4656faeaf632",
+      "bytes": 10062290,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP022.mp4",
+      "sha256": "3a8d89096e340a2e3ea4ad21dbbd082e86c87219bbec740a9e74d2f1da724971"
+    },
+    {
+      "episode": "EP023",
+      "source": "media/episodes/EP023/exports/EP023-Desk-cut03.mp4",
+      "git_blob": "fa5a6ff01a317802f74209ed040863191a8be4bd",
+      "bytes": 6200543,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP023.mp4",
+      "sha256": "ee628ec5b0e7becc75e1c9c40dd35244c63c8832a37d34171f6150fd08faff44"
+    },
+    {
+      "episode": "EP024",
+      "source": "media/episodes/EP024/exports/EP024-Desk-cut04.mp4",
+      "git_blob": "da0d0924802bc8ec95d71cf4767c9981602f78f4",
+      "bytes": 10145266,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP024.mp4",
+      "sha256": "b1097f851ced24ca7df5305e240643080b1dfe6c34dc7c803c6688a8aeee12a6"
+    },
+    {
+      "episode": "EP025",
+      "source": "media/episodes/EP025/exports/EP025-Desk-cut02.mp4",
+      "git_blob": "c74c28f936d49af62bacd863b86ed51d2c4b6bf3",
+      "bytes": 6862943,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP025.mp4",
+      "sha256": "dfe2a38339a3ab02895acba6c9ee5202f08776c6357a4b188b26cb3f39562656"
+    },
+    {
+      "episode": "EP026",
+      "source": "media/episodes/EP026/exports/EP026-Desk-cut03.mp4",
+      "git_blob": "2b4b5e7b38eaf47888b9d84e0520c98c5464bf21",
+      "bytes": 7826021,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP026.mp4",
+      "sha256": "679b6a3140dd7d2cfc41c8b17485aff69cadb892c88ce66b6a8e553868e74113"
+    },
+    {
+      "episode": "EP027",
+      "source": "media/episodes/EP027/exports/EP027-Desk-cut02.mp4",
+      "git_blob": "c4ce8eedfeaf993c6d3bfbc286be108726e03d12",
+      "bytes": 4320900,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP027.mp4",
+      "sha256": "eb51c7d1a91ddca36c4e98ff017b6c3ecf9563ff3b70d1c0c80d6e77a6eaf549"
+    },
+    {
+      "episode": "EP028",
+      "source": "media/episodes/EP028/exports/EP028-Desk-cut04.mp4",
+      "git_blob": "3bd466be8646ceaf5e4e8a5779d8009bf43089bc",
+      "bytes": 19014402,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP028.mp4",
+      "sha256": "80367daf3f5098dec48bd347f484918a36f5a16d38f5705f182248336106de7c"
+    },
+    {
+      "episode": "EP029",
+      "source": "media/episodes/EP029/exports/EP029-Desk-cut02.mp4",
+      "git_blob": "fd67567638b0e89dcf777ca7783b35b809b45521",
+      "bytes": 4704761,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP029.mp4",
+      "sha256": "09a1c9a859f219edc34f275617d8a8903d9938e88b1d4bb7fd82a9c3c4b422d9"
+    },
+    {
+      "episode": "EP030",
+      "source": "media/episodes/EP030/exports/EP030-Desk-cut02.mp4",
+      "git_blob": "cec622e312499730c4252c4d562929492c7bef8d",
+      "bytes": 5781166,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP030.mp4",
+      "sha256": "f11cdaf63aed8156a668673fbf9041c14078d223f27c87b7cc7a6b1ea711442b"
+    },
+    {
+      "episode": "EP031",
+      "source": "media/episodes/EP031/exports/EP031-Desk-cut05.mp4",
+      "git_blob": "d1bfd46b142635a9a1740899f635d56aa0637eed",
+      "bytes": 9237781,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP031.mp4",
+      "sha256": "a44e8aaf6d0f7366cebf70e319bc11bdd52871369974ae77b3e32ded7c56f65c"
+    },
+    {
+      "episode": "EP032",
+      "source": "media/episodes/EP032/exports/EP032-Desk-cut03.mp4",
+      "git_blob": "09bbfb7a64eb5ad71395d8f7f20813af9670f562",
+      "bytes": 9627827,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP032.mp4",
+      "sha256": "b033e8ca9c34d29aecae9f7f5f9457fc39e8961d0c469090173721b12c76d476"
+    },
+    {
+      "episode": "EP033",
+      "source": "media/episodes/EP033/exports/EP033-Desk-cut01.mp4",
+      "git_blob": "c779dc096126d710e6158eae77a14a5a9c814732",
+      "bytes": 3564602,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP033.mp4",
+      "sha256": "389d1b176e1d66e90c1784ca4ce032725dfbe7036d06c20d7de38283f9fb6f33"
+    },
+    {
+      "episode": "EP034",
+      "source": "media/episodes/EP034/exports/EP034-Desk-cut03.mp4",
+      "git_blob": "445661b4b3e5a95d219534f0e757166943990fa4",
+      "bytes": 9465047,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP034.mp4",
+      "sha256": "c90cf5b471d469aa8b8a8d3ad8c6bd7e36515e2bce3df5b40c9475d714605f5a"
+    },
+    {
+      "episode": "EP035",
+      "source": "media/episodes/EP035/exports/EP035-Desk-cut01.mp4",
+      "git_blob": "e6166538814d8ba07c0203d020441c5a72d4c234",
+      "bytes": 3925828,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP035.mp4",
+      "sha256": "079a13e61de97da407fa06644b1528457dd0cdc5ae96b6d88cba3e5c9b7eba4b"
+    },
+    {
+      "episode": "EP036",
+      "source": "media/episodes/EP036/exports/EP036-Desk-cut02.mp4",
+      "git_blob": "ca2db758d4c46c6a1804b45c2191a9465b1a526c",
+      "bytes": 3427804,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP036.mp4",
+      "sha256": "1c58e37a6b7612110d8d0b6038b88182aa6470847600c30a54388c6a4da42185"
+    },
+    {
+      "episode": "EP037",
+      "source": "media/episodes/EP037/exports/EP037-Desk-cut02.mp4",
+      "git_blob": "bc5f08411bc5628f3551cb477f79e77cd8cdde0f",
+      "bytes": 3632686,
+      "status": "视频验收通过",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP037.mp4",
+      "sha256": "7954acf78711374d89931c1596c97de9ab6e88ad2cc5939db17ad76f6321bfce"
+    },
+    {
+      "episode": "EP038",
+      "source": "media/episodes/EP038/exports/EP038-Desk-cut01.mp4",
+      "git_blob": "e05c5853c8a64e28db5b65fb600c1a0120dc86a0",
+      "bytes": 3123464,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP038.mp4",
+      "sha256": "79127d378f6927ca0cc78d6f80967f55ad72c9f57317d162877a42660a947155"
+    },
+    {
+      "episode": "EP039",
+      "source": "media/episodes/EP039/exports/EP039-Desk-cut01.mp4",
+      "git_blob": "d27dffb33e55ee3fba3224b6e69ae3737d216faf",
+      "bytes": 3429496,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP039.mp4",
+      "sha256": "375767eb7acbb4d7ef0e5e81821795cbd348b4409d3f41a390272de24ecb8525"
+    },
+    {
+      "episode": "EP040",
+      "source": "media/episodes/EP040/exports/EP040-Desk-cut01.mp4",
+      "git_blob": "560ccc97a1af2a825a97379801ed2150f06c4a65",
+      "bytes": 3366720,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP040.mp4",
+      "sha256": "ed9c8089327d5fc22450651f54ae3dbbb9a240302e5ef19e09eda9eff7df27df"
+    },
+    {
+      "episode": "EP051",
+      "source": "media/episodes/EP051/exports/EP051-Desk-cut01.mp4",
+      "git_blob": "f04c920d992728a33dedfd08273056437ca430ef",
+      "bytes": 3541941,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP051.mp4",
+      "sha256": "3d59df1ff8a8c232aa8dffc915eae2861cb2a23624110ffbadd0cbe3f02c78af"
+    },
+    {
+      "episode": "EP052",
+      "source": "media/episodes/EP052/exports/EP052-Desk-cut01.mp4",
+      "git_blob": "3c1b518824c0fb21b49fbc0e08e470e090fdd14f",
+      "bytes": 3379249,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP052.mp4",
+      "sha256": "43fcd870341e30e0848c3c60d5a27642d7f15f78a5e6d8898197488d6534ebbf"
+    },
+    {
+      "episode": "EP053",
+      "source": "media/episodes/EP053/exports/EP053-Desk-cut01.mp4",
+      "git_blob": "161f8fbfce913c383ce3b4a553eee1db9c1fb641",
+      "bytes": 2973539,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP053.mp4",
+      "sha256": "87720dab8dae4b5479a5e0a44f8fa059bd420b201c8597b6a49afbfdde008f3d"
+    },
+    {
+      "episode": "EP054",
+      "source": "media/episodes/EP054/exports/EP054-Desk-cut01.mp4",
+      "git_blob": "8c7717860bff4ce637f2f1e225903a454bb32ffa",
+      "bytes": 2592746,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP054.mp4",
+      "sha256": "afe4d3ead240807e1f82c435bf6c277abb5f310b1f7cfa68eb50610ffb976baa"
+    },
+    {
+      "episode": "EP055",
+      "source": "media/episodes/EP055/exports/EP055-Desk-cut01.mp4",
+      "git_blob": "d88c003ddb89e4a616d205d556354446850140e6",
+      "bytes": 3001516,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP055.mp4",
+      "sha256": "6a0be2bbef89b40cce0ae2e9fb128b6f5bc8ccd421daa5fcffd18c50554fa5aa"
+    },
+    {
+      "episode": "EP056",
+      "source": "media/episodes/EP056/exports/EP056-Desk-cut01.mp4",
+      "git_blob": "7b23ba129e9182bf73b03c6b9536479b4149d292",
+      "bytes": 3154815,
+      "status": "设计卡初稿",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP056.mp4",
+      "sha256": "0971552689b51fa60e1d0208e6d19600dc90c9ef6879179317bb6dcb50d0452c"
+    },
+    {
+      "episode": "EP057",
+      "source": "media/episodes/EP057/exports/EP057-Desk-cut01.mp4",
+      "git_blob": "013e19dac65e96424b35e52af0e41ec544dd55fd",
+      "bytes": 12412302,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP057.mp4",
+      "sha256": "9565562a52dafdf963b321e8340885b99736fa8936be53840edeb734d3f5ab1e"
+    },
+    {
+      "episode": "EP058",
+      "source": "media/episodes/EP058/exports/EP058-Desk-cut01.mp4",
+      "git_blob": "584a008a8958dba891d38f60effec4596e06a473",
+      "bytes": 11599877,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP058.mp4",
+      "sha256": "e66d37852518a87b09073350d36db317bdd3e4ad72db4d0ab15a461af1aeb337"
+    },
+    {
+      "episode": "EP059",
+      "source": "media/episodes/EP059/exports/EP059-Desk-cut01.mp4",
+      "git_blob": "9df224ebd3ba54fd4aa6cdf733eb31534f47abec",
+      "bytes": 11411465,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP059.mp4",
+      "sha256": "09da80b71e1266971e52d9472b2a5d03737f777527e2c50ed72fc2753c0f4bef"
+    },
+    {
+      "episode": "EP060",
+      "source": "media/episodes/EP060/exports/EP060-Desk-cut01.mp4",
+      "git_blob": "643b91390d2aa3e2af4983e08aa80f26ea0fd916",
+      "bytes": 11336953,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP060.mp4",
+      "sha256": "e66691b3a7c38de74680ef045f9f67706d153d37c44971def3fb23c2c6c814b9"
+    },
+    {
+      "episode": "EP061",
+      "source": "media/episodes/EP061/exports/EP061-Desk-cut01.mp4",
+      "git_blob": "b7e031334b4fc914588f778289f40e66a088e4cf",
+      "bytes": 10929263,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP061.mp4",
+      "sha256": "3b0fac8edf24916b40719238b8933a076e43f6ece2c7130d9cbb5517ad83bf5b"
+    },
+    {
+      "episode": "EP062",
+      "source": "media/episodes/EP062/exports/EP062-Desk-cut01.mp4",
+      "git_blob": "2023a0ffafdaba04ed6fd54e715bdc76dd2036fa",
+      "bytes": 11446043,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP062.mp4",
+      "sha256": "9ae4500e821a3c3b8bcc2e8ee9b9dd626bfc3769e56470af589e6339e53a52c2"
+    },
+    {
+      "episode": "EP063",
+      "source": "media/episodes/EP063/exports/EP063-Desk-cut01.mp4",
+      "git_blob": "b239547b04b945c5d836603f17fca404db4381c4",
+      "bytes": 11201173,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP063.mp4",
+      "sha256": "c3a65a1d1f1a33d1311cd59ba60922adac17085a0a6c22f6e3b6dfe7d1abcc55"
+    },
+    {
+      "episode": "EP064",
+      "source": "media/episodes/EP064/exports/EP064-Desk-cut01.mp4",
+      "git_blob": "9422da29e52e7f178be13135e78bc51d4b614faa",
+      "bytes": 11010456,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP064.mp4",
+      "sha256": "a65d2d379ac31c3e57372244351254890cf47d357bc1ffd1e3d23663c26366cf"
+    },
+    {
+      "episode": "EP065",
+      "source": "media/episodes/EP065/exports/EP065-Desk-cut01.mp4",
+      "git_blob": "d98bb6efd80e9a240b823272e02d7298ce1959f3",
+      "bytes": 11796001,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP065.mp4",
+      "sha256": "0fa6831d64ca4561510fc201667154c0e976855a6eb43201e65c69d01f632710"
+    },
+    {
+      "episode": "EP066",
+      "source": "media/episodes/EP066/exports/EP066-Desk-cut01.mp4",
+      "git_blob": "7cea821ab1555fb3b5f3658e956283e41cae5939",
+      "bytes": 12824525,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP066.mp4",
+      "sha256": "70b6c48ef7dd4e91bfd139fc970f427a6897d294c4d9249e0e1e012a2312fe4b"
+    },
+    {
+      "episode": "EP067",
+      "source": "media/episodes/EP067/exports/EP067-Desk-cut01.mp4",
+      "git_blob": "f92a5cb5769f26b71de6aaaf190e73bf90149e9f",
+      "bytes": 12634807,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP067.mp4",
+      "sha256": "f99e0e19034bc3e88d788d5c5382737b0808684d5099e69959a386c4c7ed30fe"
+    },
+    {
+      "episode": "EP068",
+      "source": "media/episodes/EP068/exports/EP068-Desk-cut01.mp4",
+      "git_blob": "847984559d41a97ceba43ed83bf1d49d948c86da",
+      "bytes": 13757642,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP068.mp4",
+      "sha256": "c536ae60fafd8b0798ce3690240e2a46d4a8dfbfad5c2286187fe3da3062ab09"
+    },
+    {
+      "episode": "EP069",
+      "source": "media/episodes/EP069/exports/EP069-Desk-cut01.mp4",
+      "git_blob": "7599fea2e4fe734963d05c68cb962d1897a83f57",
+      "bytes": 13920339,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP069.mp4",
+      "sha256": "5b06cfef5755cb5388e27d7c28406bce1dc3b4db293d4ecabcc3ac938bfa3ab9"
+    },
+    {
+      "episode": "EP070",
+      "source": "media/episodes/EP070/exports/EP070-Desk-cut01.mp4",
+      "git_blob": "9423fdfe3b66c14acee0a8d20b044c72f7011342",
+      "bytes": 13060270,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP070.mp4",
+      "sha256": "79e989dcd7601e216af4c94fce66dd620687dc376cc223eb2a0d0558d308e175"
+    },
+    {
+      "episode": "EP071",
+      "source": "media/episodes/EP071/exports/EP071-Desk-cut01.mp4",
+      "git_blob": "1637f7c564d083d09fbc273be13c491d003308a3",
+      "bytes": 12667454,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP071.mp4",
+      "sha256": "9e680489fe0034d67dc4c2b538e4440b112941e747165e40bf8a8cdc22fa67a7"
+    },
+    {
+      "episode": "EP072",
+      "source": "media/episodes/EP072/exports/EP072-Desk-cut01.mp4",
+      "git_blob": "1f5d57cba37b126ae86c958dd913d7df7e76b5ec",
+      "bytes": 13613894,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP072.mp4",
+      "sha256": "b6cbcda30c8f6306f92889055a89c0262f627f6567d762e533832de680023b40"
+    },
+    {
+      "episode": "EP073",
+      "source": "media/episodes/EP073/exports/EP073-Desk-cut01.mp4",
+      "git_blob": "f2b9c16b7d3fe18858680ad8c0f6efd2d76b439d",
+      "bytes": 13721821,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP073.mp4",
+      "sha256": "c3315dfc7b2b6d9a2f2fb611ae60a6a7866b71bd1f104748212eba77b6ba34e3"
+    },
+    {
+      "episode": "EP074",
+      "source": "media/episodes/EP074/exports/EP074-Desk-cut01.mp4",
+      "git_blob": "0ac18d180cb724b50b8f66514e7121578e3b73c5",
+      "bytes": 13037817,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP074.mp4",
+      "sha256": "8c37bf601807d6f4d20df9f613e743bbf8508c40391693e0d903886bc2db1182"
+    },
+    {
+      "episode": "EP075",
+      "source": "media/episodes/EP075/exports/EP075-Desk-cut01.mp4",
+      "git_blob": "6d523d3ecbd491dce4fb6a990f12390b813f293f",
+      "bytes": 13843496,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP075.mp4",
+      "sha256": "d307f948019147e21d40bbe885348884140374aa83116a72bfbb8fed9e171be6"
+    },
+    {
+      "episode": "EP076",
+      "source": "media/episodes/EP076/exports/EP076-Desk-cut01.mp4",
+      "git_blob": "48a5aa34ede392f0cb145abe41c789fa1bd91157",
+      "bytes": 14367576,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP076.mp4",
+      "sha256": "db1cc5c74c65aafa0e3e22b5fc9293b088d67a38771423c43aa33f36ef243059"
+    },
+    {
+      "episode": "EP077",
+      "source": "media/episodes/EP077/exports/EP077-Desk-cut01.mp4",
+      "git_blob": "64047f298d87abb0f11ec2d97e9f6071af9fe000",
+      "bytes": 13192534,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP077.mp4",
+      "sha256": "c80fff00c2fe9a296bf3102dac3ed93cd60e488dbb1f05e56c38c426aa1e53c7"
+    },
+    {
+      "episode": "EP078",
+      "source": "media/episodes/EP078/exports/EP078-Desk-cut01.mp4",
+      "git_blob": "8f4da60467b98f917e2f200fb66b77f318c14eb4",
+      "bytes": 13219407,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP078.mp4",
+      "sha256": "bac398db12b9f064611bc6b6d6ebdc6824735604c8cc66f3fa75dbe57fe14707"
+    },
+    {
+      "episode": "EP079",
+      "source": "media/episodes/EP079/exports/EP079-Desk-cut01.mp4",
+      "git_blob": "c89d1469f4124163a9e5d73453ae7909e4a9cead",
+      "bytes": 13100428,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP079.mp4",
+      "sha256": "d6acf8b5f32ef4dbe2f79fc6b4081b7008139544f1a9671324dcb6337acd585d"
+    },
+    {
+      "episode": "EP080",
+      "source": "media/episodes/EP080/exports/EP080-Desk-cut01.mp4",
+      "git_blob": "48b601264df8d2dd4dea8ceab0bcd57e4f3338dd",
+      "bytes": 12929406,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP080.mp4",
+      "sha256": "fab70c2c335f5ad28358084e446860c184e59af288128c7d7f89bcc9c717ff91"
+    },
+    {
+      "episode": "EP081",
+      "source": "media/episodes/EP081/exports/EP081-Desk-cut01.mp4",
+      "git_blob": "6807faeba625a765b2be9ae81738bd5945faf31a",
+      "bytes": 13254599,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP081.mp4",
+      "sha256": "e978124cbe64d78ff1cf37a6c76eaa0c86d4a1aefbb4555ce92eefe88bf2159e"
+    },
+    {
+      "episode": "EP082",
+      "source": "media/episodes/EP082/exports/EP082-Desk-cut01.mp4",
+      "git_blob": "3ece1f530107293e11720b03cc860e43ee69ed81",
+      "bytes": 12421515,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP082.mp4",
+      "sha256": "e887d733a8492d2dc00a8068089ce3317bb8b04e3396690aaf6864eaff6fd381"
+    },
+    {
+      "episode": "EP083",
+      "source": "media/episodes/EP083/exports/EP083-Desk-cut01.mp4",
+      "git_blob": "8f7c7d1b7c022feaeb5190931fdb71bb6a4a14c9",
+      "bytes": 12973239,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP083.mp4",
+      "sha256": "8a0e32a6bb0559ce0fbd600170808e7cd9a56e4c6c111638307454d595ba6ce1"
+    },
+    {
+      "episode": "EP084",
+      "source": "media/episodes/EP084/exports/EP084-Desk-cut01.mp4",
+      "git_blob": "d4060d078079ff08d1346e16b72054c4e5969d8a",
+      "bytes": 13989879,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP084.mp4",
+      "sha256": "8004e712164077c03c1a4b4f7d145f0bfc0a0301ec0b7c068bc6763ef0fde8a3"
+    },
+    {
+      "episode": "EP085",
+      "source": "media/episodes/EP085/exports/EP085-Desk-cut01.mp4",
+      "git_blob": "cf8234fb48621efd09d7e34746f99536b6bb7ddb",
+      "bytes": 12639859,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP085.mp4",
+      "sha256": "d6ab8ac6591173bdb0efe98d9af10f503a980b3151456f1f6e8de322905f0473"
+    },
+    {
+      "episode": "EP086",
+      "source": "media/episodes/EP086/exports/EP086-Desk-cut01.mp4",
+      "git_blob": "cb206657a4ccd7edf7c83c4d8e7e99d03c094c51",
+      "bytes": 13967179,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP086.mp4",
+      "sha256": "dc47419bf87553bb0f34e2c4b0e0a28cdc99d4dd49b18f102cd9cceb1b52a5a8"
+    },
+    {
+      "episode": "EP087",
+      "source": "media/episodes/EP087/exports/EP087-Desk-cut01.mp4",
+      "git_blob": "ddbcaefa8d27bd2ab919eb0eb66fd8e18b70b6b3",
+      "bytes": 14047982,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP087.mp4",
+      "sha256": "ca8460f28b0f1275aab9f6eee572836b9de1b0372f18c270bf7466474f798764"
+    },
+    {
+      "episode": "EP088",
+      "source": "media/episodes/EP088/exports/EP088-Desk-cut01.mp4",
+      "git_blob": "1c3584e1887e3e1911a320a72c558b0f82239d12",
+      "bytes": 14072878,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP088.mp4",
+      "sha256": "353f7a86a51ca3ea64e29d2f69e03c48b98c66d43e7683417e35b8e6cc6eaee9"
+    },
+    {
+      "episode": "EP089",
+      "source": "media/episodes/EP089/exports/EP089-Desk-cut01.mp4",
+      "git_blob": "1c0ffe8b7bb1d457c2312c6fb9f3e5985a9cc7d0",
+      "bytes": 13542043,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP089.mp4",
+      "sha256": "f50b43197ac79b01b24c774ba9cfd7db00d0d0542d545405217361524edddd28"
+    },
+    {
+      "episode": "EP090",
+      "source": "media/episodes/EP090/exports/EP090-Desk-cut01.mp4",
+      "git_blob": "95be867f074abb76e4f99a7d34b80a299832c00f",
+      "bytes": 13732268,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP090.mp4",
+      "sha256": "c315317402671a90136e41f8719424766f76092e0d3f39f088cecf136e9d0630"
+    },
+    {
+      "episode": "EP091",
+      "source": "media/episodes/EP091/exports/EP091-Desk-cut01.mp4",
+      "git_blob": "c56eaf3cf6b93546e7a63ae5dd9b7a295bbbbe0f",
+      "bytes": 13215026,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP091.mp4",
+      "sha256": "79f43ea86675eae84bc78a23b44cb0b7a7c0886f9aec3248219ce3dc578fa7aa"
+    },
+    {
+      "episode": "EP092",
+      "source": "media/episodes/EP092/exports/EP092-Desk-cut01.mp4",
+      "git_blob": "75e90aee7e7ae27b0bb1f5937ba4adab052623ed",
+      "bytes": 12952843,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP092.mp4",
+      "sha256": "313eff4537261ca65b9af0edea6635f5716d1390db794412303685e3f7e7be61"
+    },
+    {
+      "episode": "EP093",
+      "source": "media/episodes/EP093/exports/EP093-Desk-cut01.mp4",
+      "git_blob": "4cf01999b6aa8e5cfc7fe882cec8d56060a8dbc2",
+      "bytes": 13124035,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP093.mp4",
+      "sha256": "ce2e43b88ee958be3d8224c24fbc625f185a708effbcca5f71938a7f9f465655"
+    },
+    {
+      "episode": "EP094",
+      "source": "media/episodes/EP094/exports/EP094-Desk-cut01.mp4",
+      "git_blob": "80f7bb4587eff29ed91ed8f75980449043f4d478",
+      "bytes": 13809570,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP094.mp4",
+      "sha256": "0533ff956585e2848a6afaec55c94dd5b74b3e2c498f39ccff297a6970270655"
+    },
+    {
+      "episode": "EP095",
+      "source": "media/episodes/EP095/exports/EP095-Desk-cut01.mp4",
+      "git_blob": "d86fccbe7e07c1a199e48c762ead9e6f0a6a43e7",
+      "bytes": 12994793,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP095.mp4",
+      "sha256": "d03f7654f2baf7d0917be60530a7c6284fb5ff1cee5ae1362152dac4d9020286"
+    },
+    {
+      "episode": "EP096",
+      "source": "media/episodes/EP096/exports/EP096-Desk-cut01.mp4",
+      "git_blob": "e02bca0dbb9e48e98533f4e4aa546ac2427401c4",
+      "bytes": 13939179,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP096.mp4",
+      "sha256": "7eeed7c2f357ff4c00d09ab0123a1d1e52b88b43d8fec4a141a0b13051c06f4d"
+    },
+    {
+      "episode": "EP097",
+      "source": "media/episodes/EP097/exports/EP097-Desk-cut01.mp4",
+      "git_blob": "a6b57232132f78d092e84201416ea0fa8bb01648",
+      "bytes": 13448703,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP097.mp4",
+      "sha256": "c97c64297c697fab2ba7b417020da431131d26e74695cf54e8ed028e3947a984"
+    },
+    {
+      "episode": "EP098",
+      "source": "media/episodes/EP098/exports/EP098-Desk-cut01.mp4",
+      "git_blob": "72835f18f6bf37b8aeb83e9ece7813bbe27b1921",
+      "bytes": 12616861,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP098.mp4",
+      "sha256": "eab9fc5ad8fc0f6b997d917c50615134fc023939b5c09e8cbeeb7523a56d9fcc"
+    },
+    {
+      "episode": "EP099",
+      "source": "media/episodes/EP099/exports/EP099-Desk-cut01.mp4",
+      "git_blob": "fd18ab858b1db2bdb714e8fdb36a8544e51dae0c",
+      "bytes": 12733470,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP099.mp4",
+      "sha256": "df40d7a78cafc538c067b7a3a0a9570ee1e87aaa0045004b528518384f477f26"
+    },
+    {
+      "episode": "EP100",
+      "source": "media/episodes/EP100/exports/EP100-Desk-cut01.mp4",
+      "git_blob": "d11d84c8bcf15216c179481de7fcbbb9bc1b37c7",
+      "bytes": 14830409,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP100.mp4",
+      "sha256": "a56470b827a62fdca70b1d30898551e2bd60fbebe136593771130f9192f92cba"
+    },
+    {
+      "episode": "EP101",
+      "source": "media/episodes/EP101/exports/EP101-Desk-cut01.mp4",
+      "git_blob": "c51980061c09b1c9f2e1d44ddae7dec509186711",
+      "bytes": 14534322,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP101.mp4",
+      "sha256": "e125251c301782cb4616617251525cd460a5195c62f76004d6ff9239ecaadd00"
+    },
+    {
+      "episode": "EP102",
+      "source": "media/episodes/EP102/exports/EP102-Desk-cut01.mp4",
+      "git_blob": "92a3586d675b165735b75dc6dbb2048a22d337d5",
+      "bytes": 13024212,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP102.mp4",
+      "sha256": "8e5f3b46e253d6f839b8c3bf93740c34de13edfedbf422138c9f84051ebf6998"
+    },
+    {
+      "episode": "EP103",
+      "source": "media/episodes/EP103/exports/EP103-Desk-cut01.mp4",
+      "git_blob": "96ae640af37dded0a33c6ae3cdd89dc4b8f6e748",
+      "bytes": 14233985,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP103.mp4",
+      "sha256": "6d55052280b5b538ad0d0147aff0fc2289fcf0874591ac58bfed4d0ef412218f"
+    },
+    {
+      "episode": "EP104",
+      "source": "media/episodes/EP104/exports/EP104-Desk-cut01.mp4",
+      "git_blob": "33a78dbedbf7b336e946f849219c840e822e5e2b",
+      "bytes": 13593597,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP104.mp4",
+      "sha256": "e5efd8135e59f5b368f6bd6d35ec1effa500d57987ee6f7bbff96393196f6bd7"
+    },
+    {
+      "episode": "EP105",
+      "source": "media/episodes/EP105/exports/EP105-Desk-cut01.mp4",
+      "git_blob": "9b04c0aa82dfd6ea75942ede863dd9b961c84165",
+      "bytes": 12663684,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP105.mp4",
+      "sha256": "2cfdbd1669921754507f0105f9399c02ef106c48436365ba558424e500c52c8d"
+    },
+    {
+      "episode": "EP106",
+      "source": "media/episodes/EP106/exports/EP106-Desk-cut01.mp4",
+      "git_blob": "a2b21f6121da6671b286f6f82427ffbf9b6b5035",
+      "bytes": 13015421,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP106.mp4",
+      "sha256": "72a5ee815821e2eff33c776d3e9ca1f6112a96beeb779673c61f22e16e760589"
+    },
+    {
+      "episode": "EP107",
+      "source": "media/episodes/EP107/exports/EP107-Desk-cut01.mp4",
+      "git_blob": "b4b9e57556a75d6319cfd224eb680d4ba137bedc",
+      "bytes": 13311462,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP107.mp4",
+      "sha256": "67697e93b4c04105c42d0fed0231b94a76a8524245c4c1e19561ad7f6bf5c294"
+    },
+    {
+      "episode": "EP108",
+      "source": "media/episodes/EP108/exports/EP108-Desk-cut01.mp4",
+      "git_blob": "352ea86faa716a5dab7d9f03317130db3c65cae1",
+      "bytes": 12887732,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP108.mp4",
+      "sha256": "5c0579afaad445cf3bc71b1a574fe938ace6a899625c756906d0dcda26869ba9"
+    },
+    {
+      "episode": "EP109",
+      "source": "media/episodes/EP109/exports/EP109-Desk-cut01.mp4",
+      "git_blob": "601d53ad84debcc983110d0f756fbacabff5a619",
+      "bytes": 13279350,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP109.mp4",
+      "sha256": "4b359df47eccd6d395b69546b1544d9b49364db5dab5e66a4f0d2e2fdc8e7014"
+    },
+    {
+      "episode": "EP110",
+      "source": "media/episodes/EP110/exports/EP110-Desk-cut01.mp4",
+      "git_blob": "3985f10e67044f9b731c2cab5d7a201f36d7690f",
+      "bytes": 13553892,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP110.mp4",
+      "sha256": "8d283de8ceeac1fd8e755621c34c627fce90e8df61d971c9667ba440f32407e4"
+    },
+    {
+      "episode": "EP111",
+      "source": "media/episodes/EP111/exports/EP111-Desk-cut01.mp4",
+      "git_blob": "d7e84d8178c65ba415bbeb73ab5b9b27afa648a8",
+      "bytes": 13528676,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP111.mp4",
+      "sha256": "a711e61cd5b3ef037a623fb1c405e8210caa9f12425f4fb396ca1db251b2360d"
+    },
+    {
+      "episode": "EP112",
+      "source": "media/episodes/EP112/exports/EP112-Desk-cut01.mp4",
+      "git_blob": "a8ecaaab3160c90c2c995d59322e06f7546a40a0",
+      "bytes": 14173079,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP112.mp4",
+      "sha256": "4f239899825306047f8d13d46613bf5d5d34de5796bd8427efcf1f4d84a7ba83"
+    },
+    {
+      "episode": "EP113",
+      "source": "media/episodes/EP113/exports/EP113-Desk-cut01.mp4",
+      "git_blob": "ab262531d80413c89ed557a4d7448da7391f222f",
+      "bytes": 13243332,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP113.mp4",
+      "sha256": "67c0a9a5b15fe5e93bfc65214436049ab8917a46b9d1c780aecd533e12130f6c"
+    },
+    {
+      "episode": "EP114",
+      "source": "media/episodes/EP114/exports/EP114-Desk-cut01.mp4",
+      "git_blob": "c6358cf1cd3869f5c52b2bd5c4e6dec0419deb20",
+      "bytes": 13225056,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP114.mp4",
+      "sha256": "ba16f4609ff1c54f20d1b5656c70bcbaa7ca89fb239acb1631e004fc2e77f969"
+    },
+    {
+      "episode": "EP115",
+      "source": "media/episodes/EP115/exports/EP115-Desk-cut01.mp4",
+      "git_blob": "95d2f346dbb25912a24792f74b0b76e2c4b9843e",
+      "bytes": 12514393,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP115.mp4",
+      "sha256": "a83ad67ec3c4d04073dc6f974be65e28b859d0974ed5b8dff237a8cd6f233592"
+    },
+    {
+      "episode": "EP116",
+      "source": "media/episodes/EP116/exports/EP116-Desk-cut01.mp4",
+      "git_blob": "2313ea1f805b54a14e3a8ac5c2d110888d14bde3",
+      "bytes": 13085196,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP116.mp4",
+      "sha256": "7c02a558532a5f33e06f658d1e6c7c1566513815009400ee0f0a0078fa4f6890"
+    },
+    {
+      "episode": "EP117",
+      "source": "media/episodes/EP117/exports/EP117-Desk-cut01.mp4",
+      "git_blob": "6c92645ef9a3a83c1fccce85243e735f11e30dbe",
+      "bytes": 13080128,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP117.mp4",
+      "sha256": "f737c3a0e335d62f783d1ca9100a928da78bc36567ca0f36ca4ebb2fbc81f06e"
+    },
+    {
+      "episode": "EP118",
+      "source": "media/episodes/EP118/exports/EP118-Desk-cut01.mp4",
+      "git_blob": "82936eee02d86ce34ec95444db59f549c30dfab5",
+      "bytes": 12860620,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP118.mp4",
+      "sha256": "7a2e80db46680da3b9527ad7faf3f8031758451b8e0e153ba5ce160a553d62d4"
+    },
+    {
+      "episode": "EP119",
+      "source": "media/episodes/EP119/exports/EP119-Desk-cut01.mp4",
+      "git_blob": "f07bc5def756f137398e4ea34251073ea12a7973",
+      "bytes": 13278689,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP119.mp4",
+      "sha256": "ad286ea2acb0285ff486808e844d962669faef85d9c7aa992ebc181454310cd3"
+    },
+    {
+      "episode": "EP120",
+      "source": "media/episodes/EP120/exports/EP120-Desk-cut01.mp4",
+      "git_blob": "8f1b8c2c298613fde4c52c2ef75613f1f5034984",
+      "bytes": 14257314,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP120.mp4",
+      "sha256": "c22eb1b3b211fe02d6e0013cf719dc6de5107d716495ae9942b7c4e626f0d3d0"
+    },
+    {
+      "episode": "EP121",
+      "source": "media/episodes/EP121/exports/EP121-Desk-cut01.mp4",
+      "git_blob": "b8e48e5a8e34dbc4f3b095076402644998dae762",
+      "bytes": 14208837,
+      "status": "视频待审",
+      "video": "https://github.com/Tiee7/mrcloud/releases/download/ai-course-20261228-9ef39bc/EP121.mp4",
+      "sha256": "19f97b449a0369ad5b422bc6652012cd850e2f64505f0b3aa604f8a6d48e236e"
+    }
+  ]
+}

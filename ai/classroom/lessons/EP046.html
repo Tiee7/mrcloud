@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五个链接，几次实验？ · 云先生的AI课堂</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1b333d;--teal:#176354;--rule:#b6c6c0;--amber:#ffce62;--rust:#9e401e}
+body{margin:0;background:#faf9f5;color:var(--ink);font:17px/1.75 system-ui,"Noto Sans CJK SC",sans-serif}
+main{width:min(850px,90%);margin:32px auto 80px}
+header{border-top:5px solid var(--ink);padding-top:12px}
+.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header .line{font-size:15px;letter-spacing:.06em}
+b{font-weight:700}
+.tag{color:var(--teal);font-weight:600}
+h1,h2,h3,p,blockquote{margin:0}
+h1{font:700 clamp(28px,5vw,45px)/1.35 "Noto Serif CJK SC",serif;margin:27px 0 15px}
+h2{font-size:clamp(20px,3vw,24px);line-height:1.45}
+h3{font-size:17px;margin-top:15px}
+small,footer{font-size:15px;color:#49606b}
+section{border-top:1px solid var(--rule);padding:26px 0 30px}
+header,section:first-of-type{padding-bottom:24px}
+em{font:600 .83em monospace;color:var(--rust);margin-right:12px}
+mark{background:linear-gradient(transparent 64%,#ffe398 64%);color:inherit}
+p{margin-top:10px}
+pre,blockquote{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:white;border-left:3px solid var(--teal);padding:14px 18px;margin:14px 0;user-select:text}
+button{font-family:inherit;font-size:15px;line-height:1.4;font-weight:600;cursor:pointer;border:0;border-radius:7px;background:var(--ink);color:white;padding:11px 16px}
+button:hover{background:var(--teal)}
+button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #cd7016;outline-offset:3px}
+details{padding:13px 16px;background:#eaf1eb;border-radius:6px;margin-top:16px}
+summary{cursor:pointer;color:#11574c;font-weight:600}
+summary::marker{color:var(--teal)}
+.routes{display:flex;align-items:center;justify-content:center;gap:13px;margin:16px 0;text-align:center;font-size:16px}
+.routes b{padding:9px 12px;background:white;border:1px solid var(--rule);border-radius:5px;flex:1}
+.routes b:last-child{background:#ffecbc;border-color:#ffdb7a}
+label{display:block;font-weight:600;margin-top:18px}
+textarea{font:inherit;width:100%;resize:vertical;display:block;padding:12px;border:1px solid #77958f;border-radius:6px;margin:8px 0 14px;background:white;color:inherit}
+footer{border-top:1px solid var(--rule);padding-top:15px}
+#msg{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);max-width:94%;width:max-content;border-radius:8px;color:white;background:var(--teal);box-shadow:0 5px 20px #20373b20}
+#msg:not(:empty){padding:10px 18px}
+@media(max-width:550px){main{margin:18px auto 40px}body{font-size:16px}pre,blockquote{padding:12px}.routes{gap:5px;font-size:14px}.routes b{padding:6px 3px}.line{gap:8px}details{padding:12px}}
+@media print{main{margin:0;width:100%}body{font-size:11pt;background:white}button,#msg,small{display:none}pre,blockquote,details,textarea{break-inside:avoid}pre{border:1px solid #999}section{padding:10px 0}h2{break-after:avoid}}
+a{color:var(--teal);text-underline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="line"><b>云先生的AI课堂　/　第 46 课</b><span class="tag">信息检索　·　随课讲义</span></div>
+<h1>五个链接，几次实验？</h1>
+<p>周报草稿里有这样一句话。</p>
+<blockquote><mark>多项研究</mark>发现，用上 AI 编程助手，程序员<mark>平时写代码</mark>能快一半。</blockquote>
+<p>文章讲的是新研究，开头用的却可能是旧数据。想用哪句话，就让 AI 沿着那句话找出处。</p>
+</header>
+<section>
+<h2>“快一半”是从哪里来的？</h2>
+<div class="routes"><b>代码质量、经济影响两篇文章</b><span>→</span><b>GitHub 实验介绍</b></div>
+<div class="routes"><b>微软研究院的介绍页</b><span>→</span><b>研究论文</b></div>
+<p>介绍里和论文里都是 95 名程序员，写同一个小程序，两组平均用时也对得上。</p>
+<details id="links"><summary>对照课堂里的五个网页</summary>
+<p><a href="https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-code-quality/" target="_blank" rel="noopener noreferrer">GitHub 谈代码质量</a>　开头的 “Last year” 指向上一年的研究。点 “55% faster” 回到实验介绍。</p>
+<p><a href="https://github.blog/news-insights/research/the-economic-impact-of-the-ai-powered-developer-lifecycle-and-lessons-from-github-copilot/" target="_blank" rel="noopener noreferrer">GitHub 谈经济影响</a>　文中 “55% faster” 链接到同一篇实验介绍。</p>
+<p><a href="https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/" target="_blank" rel="noopener noreferrer">GitHub 介绍这次实验</a>　搜 “95 professional developers”，看两组人做了什么。</p>
+<p><a href="https://www.microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/" target="_blank" rel="noopener noreferrer">微软研究院的论文介绍</a>　点 “Publication” 打开论文全文。</p>
+<p><a href="https://arxiv.org/abs/2302.06590" target="_blank" rel="noopener noreferrer">论文摘要</a>　看 “the task” 前一句，题目是用 JavaScript 写一个 HTTP 服务器。</p>
+<p><a href="https://arxiv.org/pdf/2302.06590" target="_blank" rel="noopener noreferrer">论文全文</a>　搜 “Conditioning on completing the task”，看研究人员比较的是哪些人的用时。</p>
+</details>
+<details><summary>想让 AI 也查一遍？这里备好了五个链接</summary>
+<p>可以把下面整段发给能读网页的 AI。</p>
+<button type="button" data-source="example">复制提问和五个链接</button>
+<pre id="example">我想在周报里写“多项研究发现，用上 AI 编程助手，程序员平时写代码能快一半。”请逐篇查看下面这五个网页，只追“快一半”这个数。哪篇自己做了测试，哪篇引用了谁？把说的是同一次实验的放在一起，附上能看出这层关系的原话和链接。把实验里请了谁、做了什么、结果如何并排放，方便我核对。没读到的地方请标出来。要估计我们组维护老项目能省多少时间，接下来最该查什么？
+
+GitHub 谈代码质量　https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-code-quality/
+GitHub 谈经济影响　https://github.blog/news-insights/research/the-economic-impact-of-the-ai-powered-developer-lifecycle-and-lessons-from-github-copilot/
+GitHub 介绍这次实验　https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/
+微软研究院的论文介绍　https://www.microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/
+论文摘要　https://arxiv.org/abs/2302.06590</pre>
+</details>
+</section>
+<section>
+<h2>课堂核对卡</h2>
+<h3>这话从哪里来？</h3><p>这五个网页里，“快一半”都能追到 GitHub 在 2022 年介绍的那次实验。</p>
+<h3>谁在引用谁？</h3><p>代码质量和经济影响两篇文章都引用了当年的实验介绍。微软研究院介绍的就是手里这篇论文。</p>
+<h3>原文到底测了什么？</h3><p>两组人做同一道编程题。论文比较了做完这道题的人平均花了多久。</p>
+<h3>我还想查什么？</h3><p>有没有人专门测过，用 AI 在老项目里查问题，能省多少时间？</p>
+<h3>我会怎么写？</h3>
+<blockquote><mark>这次实验</mark>让两组程序员做<mark>同一道编程题</mark>。只看做完的人，用了 Copilot 的那组，平均用时少了一半左右。</blockquote>
+</section>
+<section>
+<h2>课后选做　换成自己要用的一句话</h2>
+<p>想试试的话，找一段 AI 帮你查过的资料，挑一句你准备转给别人的话。在原来的对话里接着问，省得再搬一遍链接。</p>
+<label for="claim">我想引用的话</label>
+<textarea rows="2" id="claim" placeholder="在这里填一句话，下面的提问会跟着变"></textarea>
+<pre id="own">就看你刚才列出的网页。我想引用的是“【这句话】”。哪些文章自己做过调查或测试，哪些引用了同一份材料？请按出处分组，附上判断时用的原句和链接。原文说的是谁、做了什么？哪里还没查到？如果我只读一段，最值得先看哪一段？</pre>
+<button type="button" data-source="own">复制这段提问</button>
+<p>回到原文看一眼，把打算转发的那句话说给朋友听。要是还拿不准，能说出缺哪份材料，也就知道下次该往哪里找了。</p>
+</section>
+<footer>第四章　信息检索、学习与独立思考</footer>
+</main>
+<div id="msg" role="status" aria-live="polite"></div>
+<script>
+const get=id=>document.getElementById(id)
+const template=get('own').textContent
+get('claim').oninput=()=>{
+  get('own').textContent=template.replace('【这句话】',()=>get('claim').value.trim()||'【这句话】')
+}
+let notice
+function say(message){
+ clearTimeout(notice)
+ get('msg').textContent=message
+ notice=setTimeout(()=>get('msg').textContent='',2500)
+}
+for(const button of document.querySelectorAll('[data-source]')){
+ button.onclick=async()=>{
+  const source=get(button.dataset.source)
+  const value=source.value??source.textContent
+  try{await navigator.clipboard.writeText(value);say('已复制')}
+  catch{
+    if(source.tagName==='TEXTAREA')source.select()
+    else{
+     const range=document.createRange()
+     range.selectNodeContents(source)
+     const selection=getSelection()
+     selection.removeAllRanges()
+     selection.addRange(range)
+    }
+    try{if(document.execCommand('copy')){say('已复制');return}}catch{}
+    say('文字已选中，请手动复制')
+  }
+ }
+}
+</script>
+</body></html>
