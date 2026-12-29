@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#103332"/><circle cx="32" cy="32" r="23" fill="none" stroke="#d8b46f" stroke-width="2"/><text x="32" y="43" text-anchor="middle" font-size="31" font-family="serif" fill="#f7ebce">史</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>云先生课堂 · 历史简牍</title>
+<rect width="64" height="64" rx="13" fill="#103d39"/>
+<g stroke-linejoin="round" stroke-linecap="round" transform="rotate(-6 32 32)">
+<path d="M6 17Q6 12 10 12H15V55H10Q6 55 6 50ZM18 10H27V53H18Z" fill="#ffcd67"/>
+<path d="M30 11H39V54H30ZM42 13H51V56H42ZM54 15Q60 15 60 19V52Q60 56 54 57Z" fill="#98e9c7"/>
+<path d="M5 21Q22 17 34 20T60 24M5 46Q22 42 34 45T60 49" stroke="#103d39" stroke-width="3.2" fill="none"/>
+<path d="M11 27V37M22.5 24V34M34.5 26V39M46 28V35" stroke="#103d39" stroke-width="2.4"/>
+</g></svg>
