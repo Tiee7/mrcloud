@@ -27,7 +27,7 @@
 
   function videoUrl(episode) {
     const template = config.videoTemplate;
-    return template ? template.replaceAll('{id}', episode.id) : `./${episode.video}?v=4`;
+    return template ? template.replaceAll('{id}', episode.id) : `./${episode.video}?v=5`;
   }
 
   function seek(seconds) {
@@ -85,7 +85,7 @@
       const thumb = document.createElement('span');
       thumb.className = 'episode-thumb';
       const image = document.createElement('img');
-      image.src = `./${episode.poster}?v=4`;
+      image.src = `./${episode.poster}?v=5`;
       image.alt = '';
       image.loading = 'lazy';
       thumb.append(image);
@@ -162,7 +162,7 @@
     error.hidden = true;
     if (changed) {
       player.pause();
-      player.poster = `./${episode.poster}?v=4`;
+      player.poster = `./${episode.poster}?v=5`;
       player.src = href;
       player.load();
     }
