@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地理课程标识预览</title>
+<style>
+:root{color-scheme:dark;--bg:#111318;--panel:#1a1d24;--ink:#f4f2ec;--muted:#adb3c0;--accent:#ff9b54;--line:#343944;--paper:#f6f4ec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,"Noto Sans CJK SC",sans-serif}
+main{max-width:920px;margin:auto;padding:42px 22px 72px}
+a{color:var(--accent)}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:.2em 0}
+p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:26px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center}
+.tile{display:grid;place-items:center;min-height:170px;border-radius:12px;margin:12px 0}
+.dark{background:#111318}.light{background:#f6f4ec}
+.mark{display:block;border-radius:50%;background:#f6f4ec;padding:6px;object-fit:contain}
+.mark-light{background:transparent;padding:0}
+.caption{font-size:.9rem;margin:8px 0 0}
+</style>
+</head>
+<body><main>
+<p>GEOGRAPHY · IDENTITY</p>
+<h1>地理课程标识</h1>
+<p>地球经纬线、山脊、海浪和太阳组成一个小尺寸也能识别的学科符号。</p>
+<div class="grid">
+<section class="card"><h2>课程页主尺寸</h2><div class="tile dark"><img class="mark" src="geography-logo.png" width="88" height="88" alt="地理课程标识"></div><p class="caption">深色页面 · 88 px · 浅纸白圆底</p></section>
+<section class="card"><h2>导航尺寸</h2><div class="tile dark"><img class="mark" src="geography-logo.png" width="56" height="56" alt="地理课程标识"></div><p class="caption">深色页面 · 56 px</p></section>
+<section class="card"><h2>紧凑尺寸</h2><div class="tile light"><img class="mark mark-light" src="geography-logo.png" width="40" height="40" alt="地理课程标识"></div><p class="caption">浅色页面 · 40 px · 透明底</p></section>
+</div>
+<p><a href="geography-logo.png" download>下载透明 PNG 源图</a> · <a href="README.md">打开适用说明</a> · <a href="../index.html">返回地理课程页</a></p>
+</main></body></html>
