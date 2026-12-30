@@ -31,3 +31,16 @@
 | CIVICS-EPC010 | 分数有疑问 | 返修版 | [成片](episodes/CIVICS-EPC010/CIVICS-EPC010-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC010/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC010/subtitles-v1.0.srt) |
 
 [备课包](https://github.com/Tiee7/learning-mate/blob/b8438ab3cf728a032faca2c395dfe933dceb97bb/civics/briefs/B02.md) · [五课时间表](curriculum/B02-v2-coverage.csv) · [口播索引](ALL-NARRATION.md) · [首轮两片工程](remotion/B02/README.md) · [三片工程及五课离线检查](remotion/B02-v2/README.md)
+
+## B03 · 七上第六至八课
+
+011、012、013、015 四课完成 AI 复听和分课制片。014 的分工结论待修，尚未制片。B04 保持待派。
+
+| 影片编号 | 课题 | 无配乐成片及依据 |
+| --- | --- | --- |
+| CIVICS-EPC011 | 同一场选拔 | [成片](episodes/CIVICS-EPC011/CIVICS-EPC011-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC011/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC011/subtitles-v1.0.srt) |
+| CIVICS-EPC012 | 朋友的请求 | [成片](episodes/CIVICS-EPC012/CIVICS-EPC012-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC012/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC012/subtitles-v1.0.srt) |
+| CIVICS-EPC013 | 轮到我做记录 | [成片](episodes/CIVICS-EPC013/CIVICS-EPC013-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC013/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC013/subtitles-v1.0.srt) |
+| CIVICS-EPC015 | 一份口述史 | [成片](episodes/CIVICS-EPC015/CIVICS-EPC015-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC015/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC015/subtitles-v1.0.srt) |
+
+[备课包](https://github.com/Tiee7/learning-mate/blob/cb64b75d49efdb553ea86c23324a8529c5e0eb3a/civics/briefs/B03.md) · [四课时间表](curriculum/B03-coverage.csv) · [口播索引](ALL-NARRATION.md) · [四片工程及离线检查](remotion/B03/README.md)
