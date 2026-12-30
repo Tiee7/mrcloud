@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q701",
+    "vframes": 6159,
+    "vduration": "205.300000",
+    "aduration": "205.270000",
+    "gap": [
+      155885,
+      161055
+    ],
+    "worst_corr": 0.99888,
+    "seconds": 200,
+    "checks": 63,
+    "sha": "2f1d72ab203b2d854470be72c8285f5ce393508dbf37ad2539cd8753bc222ce5",
+    "file": "R01-01-v2.1.mp4",
+    "lesson": "亚洲的自然环境",
+    "scope": "G15 亚洲部分",
+    "answer": "B",
+    "cues": 57,
+    "meter": {
+      "I_LUFS": -17.1,
+      "truePeak_dBFS": -1.5,
+      "ms": [
+        155890,
+        161050
+      ],
+      "rest": 5160
+    }
+  },
+  {
+    "id": "q702",
+    "vframes": 6041,
+    "vduration": "201.366667",
+    "aduration": "201.355000",
+    "gap": [
+      160880,
+      163890
+    ],
+    "worst_corr": 0.99262,
+    "seconds": 199,
+    "checks": 60,
+    "sha": "d1a1174ee4bb364eb699574b8dad437800faa993b47d981a8220be942ea19291",
+    "file": "R01-02-v2.1.mp4",
+    "lesson": "亚洲的人文环境",
+    "scope": "G08、G10、G12、G15 案例",
+    "answer": "C",
+    "cues": 54,
+    "meter": {
+      "I_LUFS": -16.9,
+      "truePeak_dBFS": -0.8,
+      "ms": [
+        160880,
+        163890
+      ],
+      "rest": 3010
+    }
+  },
+  {
+    "id": "q703",
+    "vframes": 5413,
+    "vduration": "180.433333",
+    "aduration": "180.412000",
+    "gap": [
+      136252,
+      141382
+    ],
+    "worst_corr": 0.99712,
+    "seconds": 176,
+    "checks": 53,
+    "sha": "d576d345420d547b2b596da6177231b095cb738e189af2940fb434cba115886e",
+    "file": "R01-03-v2.1.mp4",
+    "lesson": "日本",
+    "scope": "G25 主体",
+    "answer": "B",
+    "cues": 47,
+    "meter": {
+      "I_LUFS": -17.0,
+      "truePeak_dBFS": -1.6,
+      "ms": [
+        136250,
+        141380
+      ],
+      "rest": 5130
+    }
+  },
+  {
+    "id": "q704",
+    "vframes": 5102,
+    "vduration": "170.066667",
+    "aduration": "170.035000",
+    "gap": [
+      133655,
+      138885
+    ],
+    "worst_corr": 0.99531,
+    "seconds": 166,
+    "checks": 56,
+    "sha": "389ff2eb1e24a44d514064ac3aa37e2e8ce2650e75a1c1359763d04d61677885",
+    "file": "R01-04-v2.1.mp4",
+    "lesson": "东南亚",
+    "scope": "G19 主体",
+    "answer": "D",
+    "cues": 50,
+    "meter": {
+      "I_LUFS": -17.1,
+      "truePeak_dBFS": -1.6,
+      "ms": [
+        133650,
+        138880
+      ],
+      "rest": 5230
+    }
+  },
+  {
+    "id": "q705",
+    "vframes": 5177,
+    "vduration": "172.566667",
+    "aduration": "172.557000",
+    "gap": [
+      136107,
+      141227
+    ],
+    "worst_corr": 0.99904,
+    "seconds": 167,
+    "checks": 57,
+    "sha": "41b5211e44989089e7e5ef0fcb44e1765e8362dd6b281e439e9d800f633e6125",
+    "file": "R01-05-v2.1.mp4",
+    "lesson": "印度",
+    "scope": "G20 国家案例",
+    "answer": "B",
+    "cues": 51,
+    "meter": {
+      "I_LUFS": -17.1,
+      "truePeak_dBFS": -1.6,
+      "ms": [
+        136110,
+        141220
+      ],
+      "rest": 5110
+    }
+  }
+]
