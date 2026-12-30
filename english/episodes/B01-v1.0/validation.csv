@@ -1,0 +1,5 @@
+id,boards,decoded_frames,caption_checks,question_ms,countdown_ms,solution_ms,preview_ms,abs_av_duration_delta_ms,audio_windows,min_source_correlation,change_frame_comparisons,max_rgb_mae,downloaded_clip_listen_start_ms,downloaded_clip_listen_end_ms,mp4_byte_match,srt_byte_match,bgm
+EN001,18,2848,47,70370,85550,88580,110710,27,24,0.999288,0,,91000,101000,True,True,False
+EN002,15,3574,51,92380,108790,113850,141300,37,30,0.999121,288,1.955,96000,102000,True,True,False
+EN003,11,3071,43,67570,84230,87240,116790,28,26,0.999296,203,1.968,71000,81000,True,True,False
+EN004,14,3145,49,81150,99050,102120,119380,12,27,0.999216,217,2.044,65000,76000,True,True,False
