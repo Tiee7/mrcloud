@@ -1,0 +1,7 @@
+node_modules/
+frames*/
+*.ffconcat
+*.mp3
+*.wav
+*.mp4
+review/
