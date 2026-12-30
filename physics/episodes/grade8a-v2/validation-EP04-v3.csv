@@ -1,0 +1,2 @@
+ep,name,answer,file,mp4_bytes,video_seconds,source_seconds,checked_frames,subtitles,countdown_frames,audio_similarity,mp4_sha256,source_sha256,srt_sha256,sampled_frames
+EP04,速度的测量,B,EPP004-v3/EP04_v3.mp4,5883352,158.866667,158.388,2383,65,75,0.999591,446ee4aa829bede3e06ff8de6cddee10da6692fee78f34bd196b5aa532cef551,28c25f4927c892ffce3a4ec9377f6ea1d4d88a71b572d032e1bdce87d08663b4,818ffe31555346e1e72add8e8f14981bf79d743504a51ad804cac2d280238a04,36

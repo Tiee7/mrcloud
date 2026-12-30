@@ -1,0 +1,50 @@
+{
+  "original_sha256": "43b7291d37a2665a690d5bc9859e4f267db8fd7188071010c40d84642ed480c5",
+  "revision_sha256": "28c25f4927c892ffce3a4ec9377f6ea1d4d88a71b572d032e1bdce87d08663b4",
+  "script_paragraphs_equal": true,
+  "pcm_samples": 3801312,
+  "pcm_rate": 24000,
+  "decoded_seconds": 158.388,
+  "difference_seconds": 0.527,
+  "replacement_reported_v2_s": [
+    122.103,
+    126.841
+  ],
+  "replacement_reported_v3_s": [
+    122.103,
+    127.368
+  ],
+  "joins_in_silence": [
+    [
+      121.871208,
+      122.349333
+    ],
+    [
+      127.074042,
+      127.649667
+    ]
+  ],
+  "pre_correlation": 0.99603536,
+  "post_correlation": 0.99951847,
+  "detected_quiet_s": [
+    130.87,
+    135.994708
+  ],
+  "quiz_key": "B",
+  "next": "2.1 声音的产生与传播",
+  "review": "independent AI listening",
+  "full_listen_starts_s": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140
+  ],
+  "choice_C_replay_starts_s": [
+    119.25,
+    122
+  ]
+}
