@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有理数 · 七年级上册</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1380px;padding:30px;background:#fbf8ef;color:#122b39;font:17px/1.65 system-ui,"Noto Sans CJK SC",sans-serif}
+header{color:#006955;font-weight:bold;letter-spacing:.06em;border-bottom:1px solid #a4c1b7;padding-bottom:16px}
+header span{float:right}
+h1{margin:24px 0 16px;font:700 clamp(25px,3vw,41px)/1.4 "Noto Serif CJK SC",serif}
+main{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:24px;align-items:start}
+video{display:block;width:100%;aspect-ratio:16/9;background:#122b39;border-radius:10px}
+nav{display:grid;gap:8px}
+#links{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+button{font:inherit;color:inherit;background:#e5edeb;border:0;text-align:left;cursor:pointer;line-height:1.4;padding:12px 15px;border-radius:8px;min-height:46px}
+button span{display:block;font-size:14px;color:#386657;margin-bottom:3px;font-weight:bold}
+button:hover{background:#cadfdb}
+button:focus-visible,a:focus-visible{outline:3px solid #b63c19;outline-offset:2px}
+button[aria-current=true]{background:#006955;color:white}
+button[aria-current=true] span{color:#cfede8}
+#links button{padding:8px 14px;font-size:16px}
+#links button span{font-size:14px;font-variant-numeric:tabular-nums}
+a{display:inline-block;color:#006955;text-underline-offset:4px;margin:6px 20px 6px 0;padding-block:6px}
+@media(max-width:840px){body{padding:16px}main{display:block}nav{margin-top:22px}header{font-size:14px}#links{display:grid;grid-template-columns:repeat(3,1fr)}#links button{padding:8px}h1{margin-top:16px}button{font-size:16px}}
+</style>
+<header>云先生课堂　/　七上数学<span>有理数　01–05</span></header>
+<h1 id="heading"></h1>
+<main>
+<section>
+  <video preload="metadata" controls playsinline aria-labelledby="heading"></video>
+  <div id="links" aria-label="跳转到讲解片段"></div>
+  <a id="mp4" download>下载成片</a><a id="srt" download>下载字幕</a><a id="spoken">口播文本</a>
+  <div role="status"></div>
+</section>
+<nav aria-label="课程列表"></nav>
+</main>
+<script>
+const catalog=[{"episode":"EPM001","sha256":"c5f73aa9209773e5a1ee207f4d8f06c131139f7a5312b4fc523e71cae3e549be","size":4183556,"frames":3242,"distinct_inputs":505,"duration":129.68,"audio":129.65,"source":123.85,"correlation":0.999671,"worst_mean_luma_error":0.060556,"worst_frame":433,"hold":92.88,"captions":42,"title":"水位低于零，河里还有水吗？","section":"1.1　正数和负数","marks":[0,39.92,72.85,98.39,123.55],"mp3_sha256":"04f57f505477db6139f58d107b20cb80ce1363e78fdbbcc63fd6294b3c3d48b4","srt_sha256":"a0111cd5ed4f74bcdb05b90e68a225a3eac6e1b9ba0f219c6b1a63d58952c65f"},{"episode":"EPM002","sha256":"359347c8a28a3fcde71b0e1e833392121ee204f8ce146ffeca14826f1aa881df","size":3738760,"frames":3206,"distinct_inputs":600,"duration":128.24,"audio":128.21,"source":122.41,"correlation":0.999399,"worst_mean_luma_error":0.053889,"worst_frame":1657,"hold":90.73,"captions":44,"title":"写成分数就一定不是整数吗？","section":"1.2.1　有理数的概念","marks":[0,43.85,74.67,96.21,121.37],"mp3_sha256":"0d37ab7e766ac27c6fffcabcde526c5bdb0d283171a694518775d96f1556ac72","srt_sha256":"3a6fcaad7148afde3cdb468416bbdfc6dd71373ee617f238c9b849495766b124"},{"episode":"EPM003","sha256":"887fafe9911ea95b3e1d7743864573c274f4f0437ea0082f32aaef14a479301d","size":3786562,"frames":3206,"distinct_inputs":694,"duration":128.24,"audio":128.24,"source":122.44,"correlation":0.999398,"worst_mean_luma_error":0.046458,"worst_frame":1709,"hold":88.31,"captions":42,"title":"三小格一定表示 3 吗？","section":"1.2.2　数轴","marks":[0,46.27,72.7,93.77,121.8],"mp3_sha256":"84fc2800e3db2f6f0ab9ca02b1c8401ae1044a64150afa510e35028e4f1541de","srt_sha256":"a5f272b1d470f8b219935d68e45813edb2ea350a35b064e3eea4263dc4c571fd"},{"episode":"EPM004","sha256":"89f549d5600c0adb5460335738bc87770f94d2eb9ffc91425e9e6305470fcf67","size":4674435,"frames":4026,"distinct_inputs":670,"duration":161.04,"audio":161.02,"source":155.22,"correlation":0.999589,"worst_mean_luma_error":0.055486,"worst_frame":1698,"hold":100.85,"captions":52,"title":"一个负号就能判定负数吗？","section":"1.2.3　相反数","marks":[0,53.49,82.26,106.63,148.08],"mp3_sha256":"8c66f4127081f3bc753546bba9b1d0bfc7ad2546f9c5034fa58bb46bb33b7701","srt_sha256":"10c87d144bd0b5c0e0ec8d87ae49442d6cf0002378c7975580501ef9da2a7ada"},{"episode":"EPM005","sha256":"fb906524431c68928a4384164e33e400fc38fb3ad50796fc849343b2c84ffdae","size":5289247,"frames":4480,"distinct_inputs":647,"duration":179.2,"audio":179.2,"source":173.4,"correlation":0.999502,"worst_mean_luma_error":0.059792,"worst_frame":2652,"hold":113.31,"captions":61,"title":"知道离零多远，能确定位置吗？","section":"1.2.4　绝对值","marks":[0,54.69,87.03,118.88,167.96],"mp3_sha256":"5cd3adfcb8fdeacbec0317e36559e3f37fb227bd37ac2aabe3534e50c9babd7f","srt_sha256":"3706eb6259fb50203e9bb4b8b48849a65a95301e4b896b2924828a428d9763b8"}]
+const one=q=>document.querySelector(q)
+const player=one('video')
+const titles=['开场','重点','练习','答案','预告']
+const format=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0')
+const button=(parent,tag,caption,action)=>{
+  const b=document.createElement('button'),small=document.createElement('span')
+  small.textContent=tag
+  b.append(small,caption)
+  b.onclick=action
+  parent.append(b)
+  return b
+}
+function choose(i){
+  const data=catalog[i],file='../'+data.episode+'/'
+  one('#heading').textContent=data.title
+  one('[role=status]').textContent=''
+  one('#mp4').href=player.src=file+data.episode+'-v2.mp4'
+  one('#srt').href=file+'subtitles-v2.srt'
+  one('#spoken').href=file+'narration-v2.txt'
+  one('#links').replaceChildren()
+  data.marks.forEach((t,j)=>button(one('#links'),format(t),titles[j],()=>{
+    player.currentTime=t
+    player.play().catch(()=>{one('[role=status]').textContent='请点击播放键继续。'})
+  }))
+  document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-current',String(i===j)))
+}
+player.onerror=()=>{one('[role=status]').textContent='请将 B01-v2 与五个课号文件夹一起解压后打开。'}
+catalog.forEach(({section,title,episode},i)=>button(one('nav'),episode+'　'+section,title,()=>choose(i)))
+choose(0)
+</script>
+</html>
