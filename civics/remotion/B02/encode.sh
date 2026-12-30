@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+n="$1"
+case "$n" in 7) d=163.96 ;; 8) d=151.44 ;; *) exit 2 ;; esac
+id="CIVICS-EPC00$n"
+input="${2:-../EPC00$n.mp3}"
+out="${3:-../../episodes/$id/$id-v1.0.mp4}"
+ffmpeg -v error -xerror -n -threads 2 -f concat -safe 0 -i "video$n.ffconcat" -i "$input" \
+  -map 0:v -map 1:a -t "$d" -vf fps=25 -pix_fmt yuv420p -threads 2 -c:v libx264 -preset veryfast \
+  -crf 17 -g 150 -c:a aac -b:a 120k -ar 48000 -ac 1 -movflags +faststart \
+  -metadata title="道德与法治 · $id" -metadata artist="云先生课堂" "$out"
+ffprobe -v error -show_entries stream=codec_name,width,height,duration,nb_frames:format=size -of csv=p=0 "$out"
