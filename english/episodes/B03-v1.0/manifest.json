@@ -1,0 +1,153 @@
+{
+  "edition": "B03-v1.0",
+  "status": "one-video-delivered",
+  "textbook": "人教版英语 七上 Starter Unit 3 Welcome!",
+  "edition_scope": "2024 年秋起始年级，学校印次与页码待核",
+  "production": "Remotion 4.0.553 / H.264 / AAC",
+  "art": "One model-generated sheet with four scenes. Garden entrance, distant tomatoes, nearby crops and trees by a gate.",
+  "bgm": false,
+  "delivered": [
+    {
+      "id": "EN013",
+      "version": "1.0",
+      "origin": "B03 v1",
+      "bytes": 6785248,
+      "video_sha256": "53e7215c1c337690ee03e6c3335331a93771eb8b5eccc98c4f43152f43602fe9",
+      "audio_source_sha256": "8e0805bb6f0c5ceee91cce5e6faed5a678ca9afb40374600b71a869aa090c10b",
+      "caption_sha256": "defd26efccd4888ab3ba2d551bcd73d0d57ba3caa18ec44519a5af823580c2f6",
+      "illustration_sha256": [
+        "72675f4e56efafc6311f40965ea8d775935ba06f617e6b4250bdd7d13c8312ba"
+      ],
+      "duration_ms": 114083,
+      "audio_ms": 114050,
+      "codec": "H.264 / AAC, 1920x1080, 24 fps",
+      "bgm": false,
+      "decoded_frames": 2738,
+      "cue_start_ms": [
+        0,
+        830,
+        2530,
+        5460,
+        7770,
+        9320,
+        11730,
+        12880,
+        14630,
+        17350,
+        20570,
+        22900,
+        23950,
+        25580,
+        28550,
+        31000,
+        34890,
+        36540,
+        38700,
+        40410,
+        43240,
+        45980,
+        48630,
+        50050,
+        51850,
+        54210,
+        56520,
+        58170,
+        60080,
+        62400,
+        64010,
+        64960,
+        66390,
+        67400,
+        71595,
+        73030,
+        74750,
+        76940,
+        79390,
+        82000,
+        84010,
+        85190,
+        87220,
+        88750,
+        90980,
+        92740,
+        93580,
+        95890,
+        98590,
+        100770,
+        102540,
+        105630,
+        107230,
+        109100,
+        110650,
+        112420
+      ],
+      "caption_samples": 56,
+      "question_pause_ms": [
+        68590,
+        71595
+      ],
+      "preview_ms": 105630,
+      "visual_comparisons": 209,
+      "max_rgb_mae": 2.224,
+      "min_correlation": 0.999099,
+      "compared_windows": 23,
+      "title": "邀请朋友进园",
+      "section": "听说交流",
+      "script_sha256": "8827ea52770f450328c3f436984d6555cfe1cc8743ceb7cb5689128e58740aa6",
+      "video": "EN013-v1.0.mp4",
+      "caption": "EN013-v1.0.srt",
+      "caption_bytes": 3419,
+      "video_and_caption_download_verified": true,
+      "board_scenes": 13,
+      "timeline": "../EN013/timeline.csv",
+      "next_lesson": "EN014",
+      "additional_checks": {
+        "id": "EN013",
+        "frame_first_wait": 1647,
+        "frame_first_answer": 1719,
+        "frames_before_reveal": 362,
+        "frames_during_reveal": 75,
+        "neutral_green_max": 0.0058,
+        "answer_green_min": 0.1581,
+        "audio_whole_correlation": 0.999555,
+        "pause_core_peak_pcm16": 20,
+        "aac_silence_s": [
+          68.589312,
+          71.594792,
+          3.005479
+        ],
+        "all_srt_intervals": 56
+      }
+    }
+  ],
+  "withheld": [
+    "EN011",
+    "EN012",
+    "EN014",
+    "EN015"
+  ],
+  "next_batch_open": false,
+  "next_batch_action": "四课定点返修并独立重新复听，整批通过后由总调度决定",
+  "teacher_signoff": false,
+  "sources": [
+    {
+      "lessons": [
+        "EN013"
+      ],
+      "delivery": "B03 Gemini v1",
+      "producer_check_sha256": "d62fd8a0a232aa90b21f1f2e1362ebb4da944a58bf2a3670c9298278ffa6a2dc",
+      "review": {
+        "file": "B03-LISTENING.md",
+        "bytes": 8389,
+        "sha256": "53f4683878fd1c2fd6364bc1322aa3b69022ea476b18763833002b386dd0120d",
+        "download_verified": true
+      },
+      "project": {
+        "file": "EN013-Remotion-v1.0.zip",
+        "bytes": 5448217,
+        "sha256": "e106ac4cc786f936e4bfc632db9d4a962b974a5a339b45f0ed7e914ac0030d51",
+        "download_verified": true
+      }
+    }
+  ]
+}
