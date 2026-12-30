@@ -1,0 +1,61 @@
+{
+  "episode": 14,
+  "pixel_format": "yuv420p",
+  "source_sha256": "c1ee6eea904179496eeeb49302d25f311369c126b948f7afa95e55ba06e02bfa",
+  "mp4_sha256": "623bcbc0caf933f3ca851dd9d8427d09346a0f71a163d79ad6d06ab167f049fb",
+  "mp4_bytes": 6074832,
+  "source_seconds": 156.012,
+  "video_frames": 2348,
+  "video_seconds": 156.533333,
+  "audio_seconds": 156.012,
+  "audio_channels": 1,
+  "audio_similarity": 0.9995427,
+  "source_silence_s": [
+    132.374292,
+    135.419458
+  ],
+  "aac_silence_s": [
+    132.374292,
+    135.419437
+  ],
+  "countdown_s": [
+    132.39,
+    135.39
+  ],
+  "subtitles": 62,
+  "srt_sha256": "2c0c0404622ed2def9bc2dc7e1e8833ecfd66c424975d40c615099e17b7cfbdd",
+  "sample_seconds": [
+    2,
+    12.76,
+    18.19,
+    27.58,
+    32.32,
+    42.7,
+    51,
+    59.12,
+    64.11,
+    72.31,
+    79.87,
+    84.55,
+    93.54,
+    100.12,
+    107.83,
+    116.3,
+    119.62,
+    125.96,
+    129.59,
+    133.39,
+    136.45,
+    139.11,
+    148.06,
+    151.51,
+    155.61
+  ],
+  "caption_present_frames": 2295,
+  "checked_frames": 2348,
+  "countdown_frames": 45,
+  "answer_highlight_frames": 11,
+  "measured_geometry_frames": {
+    "soup": 150
+  }
+}
