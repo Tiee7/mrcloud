@@ -1,0 +1,151 @@
+[
+  {
+    "episode": "EPM011",
+    "sha256": "ad83d0d3c2b75b1f1d7a8656bca78cf7931bf962067801c1d5148fb800ad4933",
+    "size": 3193817,
+    "frames": 2404,
+    "distinct_inputs": 663,
+    "duration": 96.16,
+    "audio": 96.15,
+    "source": 98.4,
+    "cut": [
+      26.94,
+      29.94
+    ],
+    "correlation": 0.99954,
+    "worst_mean_luma_error": 0.059306,
+    "worst_frame": 92,
+    "hold": 59.941,
+    "end": 64.936,
+    "captions": 37,
+    "title": "除以分数为何可能变大？",
+    "section": "2.2.2　有理数的除法",
+    "marks": [
+      0,
+      16.73,
+      53.06,
+      64.94,
+      88.42
+    ],
+    "mp3_sha256": "7365650478bde29093c82f492d23f147d541740afaeaf10b08a54db9472b7927",
+    "srt_sha256": "ff5579b10f08ecaf18815331569985ecd10b9486d08c29e628119aa07a78eab1"
+  },
+  {
+    "episode": "EPM012",
+    "sha256": "efbcc71f5cd8939437fd287dfe1db883163a134b474645de6030f9679c242812",
+    "size": 2827564,
+    "frames": 2421,
+    "distinct_inputs": 611,
+    "duration": 96.84,
+    "audio": 96.81,
+    "source": 99.06,
+    "cut": [
+      6.43,
+      9.43
+    ],
+    "correlation": 0.999304,
+    "worst_mean_luma_error": 0.053333,
+    "worst_frame": 262,
+    "hold": 57.956,
+    "end": 62.948,
+    "captions": 40,
+    "title": "平方时负号也跟进去吗？",
+    "section": "2.3.1　乘方",
+    "marks": [
+      0,
+      24.27,
+      49.47,
+      62.95,
+      88.75
+    ],
+    "mp3_sha256": "af89296e6a4d0e4a9bb7e9f936ecbe8342c2cf72f07f3d46303d7ddc4dd7f6a7",
+    "srt_sha256": "a08f0f837cb5d69668cc40531136cbb4fb7c4d43e7e18f9fd285306839ffe476"
+  },
+  {
+    "episode": "EPM013",
+    "sha256": "d44963a2003e545796e6ac049ca55d150996bde58532f1614e81cabb8e38c53d",
+    "size": 3645406,
+    "frames": 2832,
+    "distinct_inputs": 582,
+    "duration": 113.28,
+    "audio": 113.26,
+    "source": 112.51,
+    "cut": null,
+    "correlation": 0.999532,
+    "worst_mean_luma_error": 0.059167,
+    "worst_frame": 1265,
+    "hold": 73.242,
+    "end": 78.24,
+    "captions": 42,
+    "title": "小数点到底移动几位？",
+    "section": "2.3.2　科学记数法",
+    "marks": [
+      0,
+      50.85,
+      63.14,
+      78.24,
+      103.6
+    ],
+    "mp3_sha256": "6dc1e5f6b7b52c27a6a346532045bf7136e2ccfad5ec29ec99fe6fd9eecce86a",
+    "srt_sha256": "c0ae69054afb9a3ec22d4770e55e44147396c490e0a3c307ba1696c4755abf55"
+  },
+  {
+    "episode": "EPM014",
+    "sha256": "0eefc6b95537b8e5e430e625fdb064349ab2e017f81c2cbe7679c2b40546b6fb",
+    "size": 3123126,
+    "frames": 2595,
+    "distinct_inputs": 421,
+    "duration": 103.8,
+    "audio": 103.8,
+    "source": 103.05,
+    "cut": null,
+    "correlation": 0.99892,
+    "worst_mean_luma_error": 0.056458,
+    "worst_frame": 1235,
+    "hold": 71.186,
+    "end": 74.182,
+    "captions": 42,
+    "title": "4.0 和 4 的记录精度相同吗？",
+    "section": "2.3.3　近似数",
+    "marks": [
+      0,
+      20.46,
+      64.3,
+      74.18,
+      94.11
+    ],
+    "mp3_sha256": "ddabd09f68096c8013d76b3072a158ca2f53c75aba1f6bd84ff91c0ec9bbf975",
+    "srt_sha256": "213af6dca6710b74258cad32188ffe058425c8a9638aeb269027dfb3a90efea4"
+  },
+  {
+    "episode": "EPM015",
+    "sha256": "e6ec93a5418298f3c6ccb73e3b788f35ff26f0c0e4d4a6d1df7036eeec4bf8a0",
+    "size": 3199493,
+    "frames": 2555,
+    "distinct_inputs": 379,
+    "duration": 102.2,
+    "audio": 102.18,
+    "source": 109.03,
+    "cut": [
+      43,
+      50.6
+    ],
+    "correlation": 0.999232,
+    "worst_mean_luma_error": 0.062222,
+    "worst_frame": 2329,
+    "hold": 54.157,
+    "end": 59.152,
+    "captions": 40,
+    "title": "四个一组，怎样写进位？",
+    "section": "综合与实践　进位制",
+    "marks": [
+      0,
+      30.97,
+      48.52,
+      59.15,
+      93.13
+    ],
+    "mp3_sha256": "03dc48581547473b9e4b7e1de1030ffc7157ebeb30b3902bee83ea16a9b9d3c4",
+    "srt_sha256": "1368541b78e9e68fc4c46cb6dc157f48e3daaf175c61c5640a237be103b98559"
+  }
+]
