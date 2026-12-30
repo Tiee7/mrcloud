@@ -1,0 +1,44 @@
+[
+  {
+    "id": "CIVICS-EPC006",
+    "video_sha256": "2c39794eb7d03a2ece284f6ace43e221e0840a6ec967f1af1c18cdffaf7c867c",
+    "video_bytes": 13821663,
+    "frames": 4088,
+    "changed_frames_checked": 258,
+    "max_frame_MAE_320x180": 0.522,
+    "max_caption_MAE_320x180": 0.0821,
+    "audio_correlation_decoded_24k": 0.999451,
+    "audio_seconds": 163.487,
+    "video_seconds": 163.52,
+    "subtitles": 68,
+    "panels": 19
+  },
+  {
+    "id": "CIVICS-EPC009",
+    "video_sha256": "0253fba8f44000e66242372cd35b7e1f50b20af2e60d604c01206e4c983aa300",
+    "video_bytes": 11909867,
+    "frames": 3855,
+    "changed_frames_checked": 238,
+    "max_frame_MAE_320x180": 0.5366,
+    "max_caption_MAE_320x180": 0.0837,
+    "audio_correlation_decoded_24k": 0.999506,
+    "audio_seconds": 154.188,
+    "video_seconds": 154.2,
+    "subtitles": 62,
+    "panels": 19
+  },
+  {
+    "id": "CIVICS-EPC010",
+    "video_sha256": "ce2debdfdc93fdaf3e63cb1da9f7c5034619a52dcf0114afe5d90137d7992044",
+    "video_bytes": 12646140,
+    "frames": 3865,
+    "changed_frames_checked": 245,
+    "max_frame_MAE_320x180": 0.5476,
+    "max_caption_MAE_320x180": 0.0955,
+    "audio_correlation_decoded_24k": 0.999527,
+    "audio_seconds": 154.568,
+    "video_seconds": 154.6,
+    "subtitles": 69,
+    "panels": 19
+  }
+]

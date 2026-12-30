@@ -18,16 +18,16 @@
 
 [首轮归档快照](https://github.com/Tiee7/mrcloud/tree/40d79011649e4773b598d2b9ac9f230333056958/civics) · [首轮时间码](curriculum/B01-coverage.csv)
 
-## B02 · 七上第 3 至 5 课
+## B02 · 七上第三至五课
 
-本批五课已完整复听。两课通过并制片，三处短句待原配音方返修。EPC011 只作片尾预告，B03 暂停。
+独立 AI 全量复听通过。返修的 006、009、010 首次制片。007、008 保留首版，逐字节核对原音、影片、字幕，未重新制作。B03 仅备课，不自行送配。[首轮快照](https://github.com/Tiee7/mrcloud/tree/0cedc283b05505190d4bb68ee199f537ef7c988e/civics)
 
-| 影片编号 | 课题 | 首轮结果 |
-| --- | --- | --- |
-| CIVICS-EPC006 | 把站牌设计变成一次学习 | 01:36.96–01:37.58 导览图提问中“不”后的“到”漏读，未制片 |
-| CIVICS-EPC007 | 搬家后什么还在 | [无配乐成片](episodes/CIVICS-EPC007/CIVICS-EPC007-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC007/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC007/subtitles-v1.0.srt) |
-| CIVICS-EPC008 | 餐桌上的分工 | [无配乐成片](episodes/CIVICS-EPC008/CIVICS-EPC008-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC008/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC008/subtitles-v1.0.srt) |
-| CIVICS-EPC009 | 两种批注 | 01:17.14–01:17.43 “语文”的“文”未清晰读出，未制片 |
-| CIVICS-EPC010 | 分数有疑问 | 02:28.40–02:28.75 预告中“同学”的“学”声母不清，未制片 |
+| 影片编号 | 课题 | 配音 | 无配乐成片及依据 |
+| --- | --- | --- | --- |
+| CIVICS-EPC006 | 把站牌设计变成一次学习 | 返修版 | [成片](episodes/CIVICS-EPC006/CIVICS-EPC006-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC006/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC006/subtitles-v1.0.srt) |
+| CIVICS-EPC007 | 搬家后什么还在 | 沿用首版 | [成片](episodes/CIVICS-EPC007/CIVICS-EPC007-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC007/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC007/subtitles-v1.0.srt) |
+| CIVICS-EPC008 | 餐桌上的分工 | 沿用首版 | [成片](episodes/CIVICS-EPC008/CIVICS-EPC008-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC008/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC008/subtitles-v1.0.srt) |
+| CIVICS-EPC009 | 两种批注 | 返修版 | [成片](episodes/CIVICS-EPC009/CIVICS-EPC009-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC009/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC009/subtitles-v1.0.srt) |
+| CIVICS-EPC010 | 分数有疑问 | 返修版 | [成片](episodes/CIVICS-EPC010/CIVICS-EPC010-v1.0.mp4) · [核对依据](episodes/CIVICS-EPC010/acceptance-v1.0.md) · [字幕](episodes/CIVICS-EPC010/subtitles-v1.0.srt) |
 
-[B02 资料包](https://github.com/Tiee7/learning-mate/blob/b8438ab3cf728a032faca2c395dfe933dceb97bb/civics/briefs/B02.md) · [两片时间表](curriculum/B02-coverage.csv) · [口播索引](ALL-NARRATION.md) · [Remotion 工程与离线检查](remotion/B02/README.md)
+[备课包](https://github.com/Tiee7/learning-mate/blob/b8438ab3cf728a032faca2c395dfe933dceb97bb/civics/briefs/B02.md) · [五课时间表](curriculum/B02-v2-coverage.csv) · [口播索引](ALL-NARRATION.md) · [首轮两片工程](remotion/B02/README.md) · [三片工程及五课离线检查](remotion/B02-v2/README.md)
