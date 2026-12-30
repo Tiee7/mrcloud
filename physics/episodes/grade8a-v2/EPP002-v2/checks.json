@@ -1,0 +1,51 @@
+{
+  "episode": 2,
+  "pixel_format": "yuvj420p",
+  "source_sha256": "797a908efaafb52392084adf5875be06d57433fe8b76f25c2ea1c63854739456",
+  "mp4_sha256": "586e4db2ab6b8592dbdc0c113ad814004bd0d04e236238dd4bf7b9944e1e8551",
+  "mp4_bytes": 4848664,
+  "source_seconds": 121.007,
+  "video_frames": 1823,
+  "video_seconds": 121.533333,
+  "audio_seconds": 121.007,
+  "audio_channels": 1,
+  "audio_similarity": 0.9994429,
+  "source_silence_s": [
+    97.487875,
+    100.561917
+  ],
+  "aac_silence_s": [
+    97.487875,
+    100.561937
+  ],
+  "countdown_s": [
+    97.5,
+    100.5
+  ],
+  "subtitles": 50,
+  "srt_sha256": "58c6a3961f41967edffbd4e05dd3e310e5e283b09f18012ca73a41e82dfbe169",
+  "sample_seconds": [
+    2,
+    14,
+    23,
+    31,
+    36,
+    41,
+    51,
+    59,
+    62,
+    65,
+    73,
+    80,
+    91,
+    99,
+    102,
+    107,
+    113,
+    118
+  ],
+  "caption_present_frames": 1697,
+  "checked_frames": 1823,
+  "countdown_frames": 45,
+  "answer_highlight_frames": 7
+}
