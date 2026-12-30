@@ -1,0 +1,140 @@
+{
+  "edition": "B02-v1.0",
+  "status": "one-video-delivered",
+  "textbook": "人教版英语 七上 Starter Unit 2 Keep Tidy!",
+  "edition_scope": "2024 年秋起始年级，学校印次与页码待核",
+  "production": "Remotion 4.0.553 / H.264 / AAC",
+  "art": "Three original model-generated illustration sheets. EN008 uses green rulers, red pencil case and two blue schoolbags.",
+  "bgm": false,
+  "delivered": [
+    {
+      "id": "EN008",
+      "version": "1.0",
+      "origin": "B02 v1",
+      "bytes": 4694822,
+      "video_sha256": "f35dbb2000267b0c465b37b85ddaf2c1ad33a20362635f729261dcc9203a2f26",
+      "audio_source_sha256": "c87dd3b6402a6ee81af1536408821370fb11bb2d50f56d3b107d427648df8f7f",
+      "caption_sha256": "7c4f2353135bb6dd850d73d1066400951293837bdc9c8ecf0a39c4c335335022",
+      "illustration_sha256": [
+        "b36ebb6bca1466d44fa153afeff5c646e48047201c38cebc82de09931b05cd0f",
+        "e0c50e062606fb53e4493bd9a2415abd9b1fb8b9e58b010e4f23de32b9cf32ad",
+        "154584cc3e034525b907f9663a21945f331e2091ae2234d0cec544702fd80f79"
+      ],
+      "duration_ms": 90083,
+      "audio_ms": 90070,
+      "codec": "H.264 / AAC, 1920x1080, 24 fps",
+      "bgm": false,
+      "decoded_frames": 2162,
+      "cue_start_ms": [
+        140,
+        2100,
+        4250,
+        5810,
+        7990,
+        10450,
+        11690,
+        12620,
+        15610,
+        17680,
+        20010,
+        22000,
+        24730,
+        26220,
+        28450,
+        30430,
+        31920,
+        34350,
+        37030,
+        38090,
+        40190,
+        42040,
+        43350,
+        45300,
+        46630,
+        47390,
+        49400,
+        51820,
+        52910,
+        54310,
+        55320,
+        59525,
+        61490,
+        62890,
+        65900,
+        68310,
+        70460,
+        72790,
+        73840,
+        75230,
+        76430,
+        78940,
+        80990,
+        84610,
+        86330,
+        88000
+      ],
+      "caption_samples": 46,
+      "question_pause_ms": [
+        56435,
+        59525
+      ],
+      "preview_ms": 84610,
+      "visual_comparisons": 187,
+      "max_rgb_mae": 1.64,
+      "min_correlation": 0.999287,
+      "compared_windows": 18,
+      "title": "追问物品颜色",
+      "section": "听说交流",
+      "script_sha256": "1e6547ba621554435926c3f719dbf07578b48a1610d99f2b2c9cf479cf2a6327",
+      "video": "EN008-v1.0.mp4",
+      "caption": "EN008-v1.0.srt",
+      "caption_bytes": 2827,
+      "video_and_caption_download_verified": true,
+      "board_scenes": 11,
+      "timeline": "../EN008/timeline.csv",
+      "next_lesson": "EN009",
+      "additional_checks": {
+        "id": "EN008",
+        "frame_first_wait": 1355,
+        "frame_first_answer": 1429,
+        "question_frames_without_red_object": 341,
+        "answer_frames_with_red_object": 318,
+        "neutral_red_max": 0.0,
+        "answer_red_min": 0.57,
+        "audio_whole_correlation": 0.999661,
+        "pause_peak_pcm16": 60,
+        "all_srt_intervals": 46
+      }
+    }
+  ],
+  "withheld": [
+    "EN006",
+    "EN007",
+    "EN009",
+    "EN010"
+  ],
+  "next_batch_open": false,
+  "next_batch_action": "四课定点返修并独立重新复听，整批通过后由总调度决定",
+  "teacher_signoff": false,
+  "sources": [
+    {
+      "lessons": [
+        "EN008"
+      ],
+      "delivery": "B02 Gemini v1",
+      "producer_check_sha256": "bddb04ac604f2d7ee984f4826c9c8f2bf9b54be761efba418ebbfcc16c5af963",
+      "review": {
+        "file": "B02-LISTENING.md",
+        "bytes": 7559,
+        "sha256": "1c5c3810bbc9d126f0e310b6956095b22eea0c705f7dcec853f481d2bb9626b1",
+        "download_verified": true
+      },
+      "project": {
+        "file": "EN008-Remotion-v1.0.zip",
+        "bytes": 9902926,
+        "sha256": "dc6fdba849ea385c711e66b58452c91677081afc4e34b93907e8a19c08728d1a",
+        "download_verified": true
+      }
+    }
+  ]
+}
