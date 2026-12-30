@@ -1,0 +1,59 @@
+{
+  "episode": 10,
+  "pixel_format": "yuv420p",
+  "source_sha256": "79ea97f5d989c907b235e3fab558d8f93fd6da5e707aad98d228f06ec3676e75",
+  "mp4_sha256": "069ed06a698ba65759c0eac35d21a209d364581ed6132ff79d5fcd21a51e84f5",
+  "mp4_bytes": 5259519,
+  "source_seconds": 152.468,
+  "video_frames": 2295,
+  "video_seconds": 153.0,
+  "audio_seconds": 152.468,
+  "audio_channels": 1,
+  "audio_similarity": 0.9996017,
+  "source_silence_s": [
+    128.478958,
+    131.580167
+  ],
+  "aac_silence_s": [
+    128.478958,
+    131.580167
+  ],
+  "countdown_s": [
+    128.52,
+    131.52
+  ],
+  "subtitles": 62,
+  "srt_sha256": "03db5c163136fed8245198585ebb86d6dea692b867b2b695c7b21a2a26f066a3",
+  "sample_seconds": [
+    2,
+    11.72,
+    20.64,
+    28.16,
+    34.91,
+    40.72,
+    50.89,
+    58.61,
+    67.42,
+    79.17,
+    96.03,
+    101.96,
+    120.05,
+    122.06,
+    123.92,
+    125.93,
+    129.52,
+    132.7,
+    135.29,
+    143.42,
+    149.03,
+    152.07
+  ],
+  "caption_present_frames": 2242,
+  "checked_frames": 2295,
+  "countdown_frames": 45,
+  "answer_highlight_frames": 11,
+  "measured_geometry_frames": {
+    "temperature": 150,
+    "hold": 75
+  }
+}
