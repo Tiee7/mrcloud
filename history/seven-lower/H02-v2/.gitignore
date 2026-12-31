@@ -1,0 +1,6 @@
+node_modules/
+public/
+frames/
+output/
+deck.json
+__pycache__/
