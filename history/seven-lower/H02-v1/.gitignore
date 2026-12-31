@@ -1,0 +1,5 @@
+node_modules/
+public/*.mp3
+frames/
+output/
+deck.json
