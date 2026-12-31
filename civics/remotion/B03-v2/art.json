@@ -1,0 +1,18 @@
+{
+  "1": {
+    "source": "B01/public/art1.png",
+    "sha256": "5581522ea222ddfd442a97e98e5305b5dd5a413e4a2e9b82d821d592e100b430"
+  },
+  "12": {
+    "source": "B03/public/art12.png",
+    "sha256": "ef2fb928797dcdaf112f35172a7404c7053fa71fc926e28a998cb4e06fc7661f"
+  },
+  "13": {
+    "source": "B03/public/art13.png",
+    "sha256": "e08c7e54d761e028618fab062069a7e311da8171c826b2c9221fe1e7c739d6aa"
+  },
+  "15": {
+    "source": "B03/public/art15.png",
+    "sha256": "fb47e74918c08b4b723aaaf9b9c0e0e06b0ff215d4aa2837de8c26165df5fe0e"
+  }
+}

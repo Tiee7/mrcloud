@@ -1,0 +1,16 @@
+[
+  {
+    "id": "CIVICS-EPC014",
+    "video_sha256": "7accc3908b5fbd0d34cc6b61a0d3ee61c688a474fc7f864ce464b519f4181c20",
+    "video_bytes": 15886010,
+    "frames": 4473,
+    "changed_frames_checked": 335,
+    "max_frame_MAE_320x180": 0.1441,
+    "max_caption_MAE_320x180": 0.0782,
+    "audio_correlation_decoded_24k": 0.999315,
+    "audio_seconds": 178.911,
+    "video_seconds": 178.92,
+    "subtitles": 75,
+    "panels": 26
+  }
+]

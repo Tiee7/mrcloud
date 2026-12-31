@@ -1,0 +1,16 @@
+{
+  "name": "civics-first-semester",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "render": "node render.cjs",
+    "preview": "node render.cjs --preview"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.553",
+    "@remotion/renderer": "4.0.553",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.553"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "EPC014",
+  "mp3_bytes": 3579885,
+  "duration": 178.911,
+  "hz": 24000,
+  "pause": 118.66,
+  "samples": 4293864,
+  "quiet_samples": 120000,
+  "peak": 1,
+  "rms_dbfs": -16.5864,
+  "prefix_seconds": 162.7,
+  "suffix_seconds": 7.95,
+  "correlations": [
+    0.99999533,
+    0.99983697
+  ],
+  "patch": [
+    162.767,
+    170.102
+  ],
+  "delta_seconds": 3.358,
+  "characters_no_punctuation": 723,
+  "characters_with_punctuation": 794
+}
