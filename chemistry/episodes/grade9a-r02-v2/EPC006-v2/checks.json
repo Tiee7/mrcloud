@@ -1,0 +1,34 @@
+{
+  "id": "A06",
+  "source_sha256": "9fe66433eb2484f9e4b58a1f32ff3e5598426b1b1b455d772bcdd58f72a42a9e",
+  "mp4_sha256": "6f3a8846a8ad563dc1c65210a31f1cebb7e4cfd19aa622572bb4de992605d34f",
+  "mp4_bytes": 4493910,
+  "codec": "H.264 + AAC mono 24 kHz",
+  "width": 1280,
+  "height": 720,
+  "fps": 15,
+  "frames": 2399,
+  "source_pcm_seconds": 159.454208,
+  "aac_duration": 159.454,
+  "video_seconds": 159.933333,
+  "source_silence": [
+    129.109042,
+    132.162083,
+    3.053042
+  ],
+  "aac_silence": [
+    129.109042,
+    132.162083,
+    3.053042
+  ],
+  "voice_correlation": 0.9999105,
+  "subtitle_count": 62,
+  "subtitle_mismatch_frames": 0,
+  "caption_edge_frames": 0,
+  "unexpected_dark_frames": 0,
+  "quiz_answer": "C",
+  "timer_frames": 46,
+  "answer_shown_frames": 37,
+  "timing_mismatches": 0,
+  "sampled_frames": 19
+}
